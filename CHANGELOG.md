@@ -192,4 +192,61 @@ Execution may proceed once the following operational setup steps are completed (
 
 ---
 
+## 2026-05-28 (round 5)
+
+**[add]** NIB-001 Phase 2 operational setup complete. Generation may now proceed.
+
+```
+benchmark_id:   NIB-001
+phase:          Phase 2 operational setup
+date:           2026-05-28
+author:         Orchestration Agent
+```
+
+**Setup actions completed:**
+
+**1. Runtime source asset copied:**
+
+```
+source:      queue/on-floor.png   (canonical — audit-reviewed, immutable)
+destination: source/on-floor.png  (runtime — generator consumption path)
+file_size:   132422 bytes (byte-identical — confirmed)
+```
+
+**2. NIB-001 template YAMLs created (new files, no existing templates modified):**
+
+```
+templates/nib_001_slot4.yaml  — Template A, detail role at slot 4, 8 slots ✓
+templates/nib_001_slot6.yaml  — Template B, detail role at slot 6, 8 slots ✓
+templates/nib_001_slot8.yaml  — Template C, detail role at slot 8, 8 slots ✓
+```
+
+Prompt language sourced exclusively from `benchmarks/NIB-001_PROMPT_DESIGN.md` §5.
+All required fields present per existing template schema (id, label, role, pose, framing, environment, mood, aesthetic_modifier).
+
+**3. Forbidden semantic leakage audit — all templates CLEAN:**
+
+Programmatic scan (Python/yaml parse) of all slot field content against §5a, §5b, §5c forbidden term list. No forbidden terms found in any template slot language.
+
+**4. §5d Prompt audit clearance issued:**
+
+- Template A (8 runs: nib_slot4_A1 through nib_slot4_D2): **CLEARED**
+- Template B (2 runs: nib_slot6_A1, nib_slot6_A2): **CLEARED**
+- Template C (2 runs: nib_slot8_A1, nib_slot8_A2): **CLEARED**
+
+Full clearance record: `benchmarks/NIB-001_PROMPT_AUDIT.md`
+
+**Frozen state — confirmed unchanged from Round 4:**
+
+- `generator.py` — unmodified ✓
+- `providers/` — unmodified ✓
+- `config.yaml` — unmodified ✓
+- Existing `templates/` files — unmodified ✓ (new NIB-001 files added only)
+
+**No generation has occurred. This entry records setup only.**
+
+**NIB-001 Phase 2 generation is ready to execute.** Run sequentially per `benchmarks/NIB-001_PROMPT_DESIGN.md` §3b.
+
+---
+
 *This file was created 2026-05-28 to track project-level changes. Prior benchmark work is recorded in `EVOLUTION.md` and the individual benchmark documents under `benchmarks/`.*

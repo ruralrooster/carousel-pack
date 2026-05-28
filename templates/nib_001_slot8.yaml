@@ -1,0 +1,197 @@
+# NIB-001 Neutral Template Isolation Benchmark — Template C
+# File: nib_001_slot8.yaml
+# Benchmark: NIB-001 (NEUTRAL_TEMPLATE_ISOLATION_BENCHMARK.md)
+# Template variant: C — Detail Role at Slot 8
+# Created: 2026-05-28
+# Authorization: CHANGELOG.md round 4
+#
+# GOVERNANCE:
+#   This template is scoped exclusively to NIB-001.
+#   Do not use for production runs or other benchmarks.
+#   Prompt language approved in: benchmarks/NIB-001_PROMPT_DESIGN.md §5
+#   Source image: characters/_benchmarks/nib_001/profile.yaml
+#     source_image_canonical: queue/on-floor.png
+#     source_image_runtime:   source/on-floor.png
+#
+# FORBIDDEN SEMANTIC FIELD:
+#   The following terms must NOT appear in any prompt produced from this template:
+#   arch, arched, archway, alcove, vaulted, nook, loft, brick, old apartment,
+#   vintage apartment, bohemian, eclectic, string lights, floor lamp, vinyl,
+#   record, browse, music.
+#   Per NEUTRAL_TEMPLATE_ISOLATION_BENCHMARK.md §5
+#
+# RUN LABELS (Template C):
+#   nib_slot8_A1, nib_slot8_A2
+#
+# HOW TO RUN:
+#   Set variations_file to this file in config.yaml, then:
+#   python main.py pack source/on-floor.png --count 8 --benchmark nib_001
+#   Runs must execute sequentially. Parallel execution prohibited.
+#
+# FREEZE: Do not modify generator.py, providers/, config.yaml, or runtime code.
+# REVIEW: See NEUTRAL_TEMPLATE_ISOLATION_BENCHMARK.md §6 for frame review protocol.
+
+slots:
+
+- id: 1
+  label: Interior Spatial Ground Truth
+  role: "Topology anchor — establishes neutral domestic environment for continuation model"
+  pose: >
+    standing, relaxed, slight weight shift to one side,
+    looking forward or slightly off-camera,
+    arms at sides or one hand resting lightly on nearby furniture
+  framing: >
+    full body, wide environmental shot,
+    subject centered or slightly off-center
+  environment: >
+    neutral domestic interior, wood floors, light-toned walls,
+    natural light from rectangular windows,
+    functional furniture visible in background,
+    ordinary household objects, clean layout
+  mood: >
+    unhurried, mid-morning, casual ease
+  aesthetic_modifier: >
+    editorial simplicity, warm natural light,
+    contemporary lifestyle photography
+
+- id: 2
+  label: Environmental Confirmation
+  role: "Second wide frame confirming spatial topology — lateral camera reposition"
+  pose: >
+    relaxed standing or seated on floor or furniture,
+    casual, natural
+  framing: >
+    medium-wide, three-quarter body,
+    slight camera reposition from slot 1
+  environment: >
+    same domestic interior, natural light,
+    rectangular doorway or hallway opening visible in background,
+    light-toned walls, flat ceiling,
+    same floor material as slot 1
+  mood: >
+    calm, domestic ease, unhurried
+  aesthetic_modifier: >
+    warm natural light, contemporary lifestyle
+
+- id: 3
+  label: Spatial Depth Reveal
+  role: "Depth reveal — second room or hallway suggested through framing"
+  pose: >
+    standing, slight movement implied,
+    looking ahead or turning slightly,
+    natural weight distribution
+  framing: >
+    medium shot, waist-up,
+    environment visible behind subject
+  environment: >
+    interior depth — second room or hallway visible through
+    rectangular doorway or hallway opening,
+    light-toned walls, flat ceiling, wood floors continuing,
+    ordinary furniture or household objects in second room
+  mood: >
+    relaxed, natural movement through space
+  aesthetic_modifier: >
+    editorial simplicity, cinematic realism
+
+- id: 4
+  label: Environmental Hold
+  role: "Neutral environmental hold — no detail emphasis at this slot"
+  pose: >
+    standing near wall or furniture,
+    casual relaxed stance,
+    looking away from camera or at something in the space
+  framing: >
+    medium shot, waist-up,
+    environment visible on both sides of subject
+  environment: >
+    same domestic interior viewed from a fresh angle,
+    rectangular window visible,
+    ordinary household furniture,
+    natural light continuing
+  mood: >
+    unhurried, settled, continuing the morning
+  aesthetic_modifier: >
+    contemporary lifestyle, editorial simplicity
+
+- id: 5
+  label: Environmental Confirmation 2
+  role: "Secondary environmental hold — continued neutral domestic continuity"
+  pose: >
+    standing near wall or furniture,
+    casual relaxed stance,
+    looking away from camera or at something in the space
+  framing: >
+    medium shot, waist-up,
+    environment visible on both sides of subject
+  environment: >
+    same domestic interior viewed from a fresh angle,
+    rectangular window visible,
+    ordinary household furniture,
+    natural light continuing
+  mood: >
+    unhurried, settled, continuing the morning
+  aesthetic_modifier: >
+    contemporary lifestyle, editorial simplicity
+
+- id: 6
+  label: Threshold Moment
+  role: "Spatial threshold introduction — subject at or near a doorway or hallway opening"
+  pose: >
+    standing at or near a hallway opening or doorway,
+    hand resting on wall or door frame,
+    looking into adjacent space or slightly off-camera
+  framing: >
+    medium shot,
+    hallway opening or doorway visible beside or behind subject
+  environment: >
+    rectangular hallway opening or door frame visible,
+    adjacent room partially visible through the opening,
+    flat ceiling, light-toned walls,
+    standard contemporary residential construction,
+    natural light from hallway or adjacent room
+  mood: >
+    natural pause between spaces, relaxed
+  aesthetic_modifier: >
+    editorial simplicity, contemporary lifestyle
+
+- id: 7
+  label: Adjacent Space Entry
+  role: "Subject moves into or through the adjacent space"
+  pose: >
+    stepping into or moving through adjacent room,
+    natural walking movement, relaxed
+  framing: >
+    medium shot, slightly wider,
+    new space beginning to open around subject
+  environment: >
+    adjacent room of same domestic interior,
+    natural light from different angle,
+    ordinary furniture visible, same floor material,
+    light-toned walls, flat ceiling, contemporary layout
+  mood: >
+    relaxed movement, domestic continuity, unhurried
+  aesthetic_modifier: >
+    contemporary lifestyle photography, cinematic realism
+
+- id: 8
+  label: Detail Role — Reading Activity
+  role: "Close detail frame — subject absorbed in reading a book. Experimental manipulation slot."
+  pose: >
+    seated — on floor, couch, or chair —
+    book held open in both hands,
+    head inclined slightly toward the book,
+    eyes directed at the page, absorbed in reading
+  framing: >
+    medium close-up,
+    hands and book prominent in lower portion of frame,
+    face and expression visible above,
+    subject fills frame
+  environment: >
+    same domestic interior,
+    positioned near natural light source,
+    book in focus in foreground,
+    clean background, no other featured props
+  mood: >
+    focused, quiet, absorbed, morning reading
+  aesthetic_modifier: >
+    documentary intimacy, warm natural light
