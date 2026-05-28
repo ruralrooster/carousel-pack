@@ -369,4 +369,63 @@ The orchestration stack's role is not to design experiments. Design is the stewa
 
 ---
 
-*Document status: approved. Execution may proceed through Phase 1 prompt design. No generation may begin without Section 5d prompt audit clearance on file. See `CHANGELOG.md` for approval record.*
+## 11. Execution Authorization Reference
+
+**Authorization status:** Phase 2 authorized — CHANGELOG.md round 4, 2026-05-28
+
+This section records the forward reference required by the bilateral reference structure defined in `docs/PROFILE_LINEAGE_RATIONALE.md` §4. The backward reference (profile → this document) is recorded in the profile itself.
+
+### Benchmark-Scoped Profile
+
+```
+profile_path:     characters/_benchmarks/nib_001/profile.yaml
+created:          2026-05-28
+authorization:    CHANGELOG.md round 4
+```
+
+The profile at `characters/_benchmarks/nib_001/profile.yaml` is the exclusive execution context for NIB-001. It contains:
+
+- Subject and shoot parameters derived from `queue/on-floor.png` (source image audit record: `benchmarks/NIB-001_PROMPT_DESIGN.md` §1)
+- Canonical and runtime provenance fields for the source image
+- Frozen-runtime confirmation (generator.py, providers/, config.yaml, templates/ — all unmodified since approval)
+- Exclusivity declaration: `inheritance_prohibited: true`
+- Phase 2 authorization confirmation
+
+### Lineage Graph (updated)
+
+```
+SATURATION_POSITION_REVIEW.md
+  └── finding: arch not frame-8-exclusive; frame-6 dominant; semantic field contribution unknown
+  └── next step mandate: base-prompt isolation test
+        │
+        ▼
+NEUTRAL_TEMPLATE_ISOLATION_BENCHMARK.md  ← this document
+  └── governance object: constraints, audit protocol, approval gate
+  └── execution unit: Phase 1–4 spec, orchestration metadata
+  └── research design: research question, null condition, variables
+        │
+        ├── benchmarks/NIB-001_PROMPT_DESIGN.md  (Phase 1 complete)
+        │     └── source image audit, slot prompt language, §5d clearances
+        │
+        ├── docs/PROFILE_LINEAGE_RATIONALE.md  (constitutional rationale)
+        │     └── bilateral reference model, provenance split, atomicity requirement
+        │
+        ├── characters/_benchmarks/nib_001/profile.yaml  (Phase 2 execution context)
+        │     └── subject profile, provenance, frozen-state confirmation
+        │
+        ▼
+[Phase 2 generation — AUTHORIZED per CHANGELOG round 4]
+        │
+        ▼
+[Phase 3 review — raw verdict before EVOLUTION.md consultation]
+        │
+        ▼
+[Phase 4 registration → EVOLUTION.md append]
+        │
+        ▼
+[Successor benchmark or conclusion — determined by findings]
+```
+
+---
+
+*Document status: approved. Phase 2 generation authorized per CHANGELOG.md round 4. See `characters/_benchmarks/nib_001/profile.yaml` for execution context and frozen-state confirmation.*

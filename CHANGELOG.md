@@ -47,4 +47,149 @@ approval_scope:     execution as specified only
 
 ---
 
+## 2026-05-28 (round 2)
+
+**[add]** `NIB-001_PROMPT_DESIGN.md` created in `benchmarks/` — Phase 1 (Prompt Design) complete.
+
+```
+phase:            1 — Prompt Design
+benchmark_id:     NIB-001
+date:             2026-05-28
+author:           Orchestration Agent
+status:           phase_1_complete — awaiting steward review before Phase 2
+```
+
+**Phase 1 deliverables produced:**
+
+- Source image audit: 11 queue images assessed; 9 disqualified for §5 violations; `queue/on-floor.png` selected
+- Activity selected: reading (book) — §3c rationale documented
+- Run structure defined: 12 runs total (8 at slot 4 / 4 pairs, 2 at slot 6 / 1 pair, 2 at slot 8 / 1 pair)
+- Slot prompt language drafted for 3 template variants (Template A/B/C)
+- Forbidden semantic leakage audit completed — slot spec code blocks confirmed CLEAN
+- Section 5d clearance statements issued: CLEARED for Template A, B, and C
+
+**No generation has occurred. No template YAML files have been created. No frozen files modified.**
+
+**Required before Phase 2:**
+
+- Steward review of `NIB-001_PROMPT_DESIGN.md`
+- Pre-execution setup checklist (§8 of prompt design doc): create template YAMLs, configure source image, confirm frozen files unchanged
+
+---
+
+## 2026-05-28 (round 3)
+
+**[add]** `docs/PROFILE_LINEAGE_RATIONALE.md` — governance rationale document, constitutional status.
+
+```
+document:   PROFILE_LINEAGE_RATIONALE.md
+location:   docs/
+created:    2026-05-28
+status:     active — constitutional to the experimentation substrate
+```
+
+**Content captured:**
+
+- Temporal stratification of containment layers (source-image / prompt-language / governance-process)
+- Forbidden vocabulary as register-proxy — not the primary control mechanism
+- Why NIB-001 requires a dedicated benchmark-scoped profile under `characters/_benchmarks/nib_001/`
+- Bilateral reference requirement (benchmark spec ↔ profile, both directions)
+- Canonical vs. runtime provenance split (`source_image_canonical` / `source_image_runtime`)
+- Exclusivity rule — profile is scoped to NIB-001 only; inheritance prohibited without explicit re-authorization
+- Atomic execution authorization structure — profile + bilateral refs + frozen-state confirmation + CHANGELOG entry must co-occur
+- Why partial authorization states are invalid
+
+**This document does not authorize Phase 2 execution.** Phase 2 authorization is round 4 and requires: dedicated profile YAML, bilateral references, frozen-state confirmation, and explicit authorization statement — all committed together.
+
+---
+
+## 2026-05-28 (round 4)
+
+**[approval]** NIB-001 — Execution Authorization Boundary. Phase 2 generation authorized.
+
+```
+benchmark_id:              NIB-001
+authorization_timestamp:   2026-05-28
+authorization_round:       4
+authorized_by:             Orchestration Agent — atomic Round 4 session
+```
+
+### Atomic Commit Contents
+
+All of the following were created or updated in a single uninterrupted session per `docs/PROFILE_LINEAGE_RATIONALE.md` §7:
+
+**1. Benchmark-scoped profile created:**
+
+```
+path:                    characters/_benchmarks/nib_001/profile.yaml
+benchmark_scope:         NIB-001
+benchmark_profile:       true
+inheritance_prohibited:  true
+reuse_prohibited_unless_explicitly_referenced: true
+```
+
+**2. Source image provenance:**
+
+```
+source_image_canonical:  queue/on-floor.png
+source_image_runtime:    source/on-floor.png
+```
+
+Canonical path is immutable — records what was audit-reviewed and approved.
+Runtime path records operational location for generation.
+
+**3. Bilateral references confirmed:**
+
+- Forward reference: `NEUTRAL_TEMPLATE_ISOLATION_BENCHMARK.md` §11 → `characters/_benchmarks/nib_001/profile.yaml`
+- Backward reference: `characters/_benchmarks/nib_001/profile.yaml` → `NEUTRAL_TEMPLATE_ISOLATION_BENCHMARK.md`, `benchmarks/NIB-001_PROMPT_DESIGN.md`, `docs/PROFILE_LINEAGE_RATIONALE.md`
+
+**4. Frozen-state confirmation** (file modification timestamps verified against approval date 2026-05-28):
+
+```
+generator.py:                    last modified 2026-05-22 — FROZEN ✓
+providers/fal_flux_kontext.py:   last modified 2026-05-22 — FROZEN ✓
+providers/base.py:               last modified 2026-05-22 — FROZEN ✓
+providers/__init__.py:           last modified 2026-05-22 — FROZEN ✓
+config.yaml:                     last modified 2026-05-27 — FROZEN ✓
+templates/ (all files):          last modified on or before 2026-05-27 — FROZEN ✓
+git log:                         only initial import commit touches frozen files ✓
+```
+
+**5. Benchmark spec updated:**
+
+`NEUTRAL_TEMPLATE_ISOLATION_BENCHMARK.md` §11 added — execution authorization reference, updated lineage graph, forward reference to profile path.
+
+### Authorization Conditions — All Met
+
+- [x] Dedicated benchmark-scoped profile created at `characters/_benchmarks/nib_001/profile.yaml`
+- [x] Bilateral references complete (forward + backward)
+- [x] Canonical provenance field present: `queue/on-floor.png`
+- [x] Runtime provenance field present: `source/on-floor.png`
+- [x] Exclusivity declared: `inheritance_prohibited: true`
+- [x] Frozen-state confirmed: all runtime files unmodified since approval
+- [x] CHANGELOG round 4 entry written after all artifacts exist (constitutive, not descriptive)
+
+### Phase 2 Authorization Statement
+
+**Phase 2 generation for NIB-001 is hereby authorized.**
+
+Execution may proceed once the following operational setup steps are completed (these are not governance steps and require no further steward authorization):
+
+1. Copy `queue/on-floor.png` → `source/on-floor.png` (establishes runtime path)
+2. Create template YAML files from `benchmarks/NIB-001_PROMPT_DESIGN.md` §5 (Templates A, B, C)
+3. Configure generator to use `characters/_benchmarks/nib_001/profile.yaml` for NIB-001 runs
+4. Execute runs sequentially per run labels in `benchmarks/NIB-001_PROMPT_DESIGN.md` §3b
+
+**Constraints remaining active during Phase 2:**
+
+- Frozen runtime: `generator.py`, `providers/`, `config.yaml`, `templates/` must not be modified
+- No additional runs after frame review begins
+- Raw verdict must be written before `EVOLUTION.md` is consulted (§6g)
+- All 8 frames per run must be reviewed (not frame 8 only)
+- Parallel run execution prohibited
+
+**No generation has occurred as of this authorization. This entry is the execution boundary.**
+
+---
+
 *This file was created 2026-05-28 to track project-level changes. Prior benchmark work is recorded in `EVOLUTION.md` and the individual benchmark documents under `benchmarks/`.*

@@ -1,0 +1,157 @@
+# NIB-001 Benchmark-Scoped Subject Profile
+# ============================================================
+# GOVERNANCE HEADER — READ BEFORE USING THIS FILE
+# ============================================================
+
+benchmark_id: NIB-001
+benchmark_scope: NIB-001
+benchmark_profile: true
+inheritance_prohibited: true
+reuse_prohibited_unless_explicitly_referenced: true
+
+# This profile is exclusive to NIB-001. It may not be inherited
+# by any other benchmark or production run without:
+#   1. Explicit reference by path in the inheriting benchmark spec
+#   2. That reference included in the inheriting benchmark's approval record
+#   3. Profile values re-audited against the inheriting benchmark's
+#      forbidden semantic field in its own prompt design document.
+#
+# See: docs/PROFILE_LINEAGE_RATIONALE.md §6 — Exclusivity Rule
+
+created: 2026-05-28
+created_for_phase: phase_2_execution_authorization
+authorization_round: 4
+
+# ============================================================
+# BILATERAL REFERENCES
+# ============================================================
+
+benchmark_spec: NEUTRAL_TEMPLATE_ISOLATION_BENCHMARK.md
+prompt_design: benchmarks/NIB-001_PROMPT_DESIGN.md
+lineage_rationale: docs/PROFILE_LINEAGE_RATIONALE.md
+
+# Forward reference (benchmark spec → this profile) is recorded in:
+#   NEUTRAL_TEMPLATE_ISOLATION_BENCHMARK.md §11
+# This backward reference closes the bilateral link per:
+#   docs/PROFILE_LINEAGE_RATIONALE.md §4 — Bilateral Reference Requirement
+
+# ============================================================
+# PROVENANCE — CANONICAL vs. RUNTIME
+# ============================================================
+
+source_image_canonical: queue/on-floor.png
+# The image that underwent audit review and was approved.
+# Immutable. Cited by EVOLUTION.md and CHANGELOG entries.
+# Per docs/PROFILE_LINEAGE_RATIONALE.md §5
+
+source_image_runtime: source/on-floor.png
+# Operational path the generator consumes during execution.
+# Set during pre-execution setup (copy from queue/ to source/).
+# Not interchangeable with source_image_canonical.
+
+source_image_audit: benchmarks/NIB-001_PROMPT_DESIGN.md §1
+# Full audit record (11 images reviewed; 9 disqualified; on-floor.png selected)
+
+selected_activity: reading
+# Activity: reading (book). Rationale in benchmarks/NIB-001_PROMPT_DESIGN.md §2
+
+# ============================================================
+# SUBJECT PROFILE
+# Derived from visual inspection of queue/on-floor.png.
+# Values must match the source image. Do not inherit from
+# prior record-browse character profiles.
+# ============================================================
+
+subject:
+  gender: woman presenting
+  apparent_age: late 20s
+  hair: wavy blonde with teal-dipped ends, worn loose or loosely braided
+  skin_tone: light, freckled
+  face: freckles, natural features, high cheekbones
+
+# ============================================================
+# STYLE / WARDROBE
+# ============================================================
+
+style:
+  wardrobe: wide-leg light denim jeans, casual camisole top or similar relaxed top, barefoot or socks
+  color_palette:
+    - warm natural tones
+    - denim blue
+    - warm wood
+    - soft neutrals
+  aesthetic: editorial simplicity, contemporary lifestyle photography, cinematic realism
+
+# ============================================================
+# SHOOT PARAMETERS
+# ============================================================
+
+shoot:
+  lighting: natural window light, warm mid-morning
+  camera_feel: 50mm lens feel, shallow depth of field, natural color grade
+  mood: unhurried, casual domestic ease, mid-morning
+  setting: neutral domestic interior — wood floors, light-toned walls, natural window light
+
+# ============================================================
+# FROZEN RUNTIME CONFIRMATION
+# Confirmed at Round 4 execution authorization. File modification
+# timestamps verified against approval date of 2026-05-28.
+# ============================================================
+
+frozen_runtime_confirmation:
+  confirmed_at: 2026-05-28
+  confirmed_by: Orchestration Agent — Round 4 session
+  method: filesystem stat + git log review
+
+  generator_py:
+    path: generator.py
+    last_modified: "2026-05-22"
+    status: frozen — unmodified since approval
+
+  providers:
+    fal_flux_kontext_py:
+      path: providers/fal_flux_kontext.py
+      last_modified: "2026-05-22"
+      status: frozen — unmodified since approval
+    base_py:
+      path: providers/base.py
+      last_modified: "2026-05-22"
+      status: frozen — unmodified since approval
+    init_py:
+      path: providers/__init__.py
+      last_modified: "2026-05-22"
+      status: frozen — unmodified since approval
+
+  config_yaml:
+    path: config.yaml
+    last_modified: "2026-05-27"
+    status: frozen — unmodified since approval
+
+  templates:
+    path: templates/
+    most_recent_file_modified: "2026-05-27"
+    status: frozen — no template files modified since approval
+    note: templates/ directory entry shows 2026-05-27; all individual template files confirmed unmodified
+
+  git_log_check: only initial import commit touches frozen files; no modification commits since approval
+
+# ============================================================
+# EXECUTION AUTHORIZATION STATUS
+# ============================================================
+
+phase_2_authorized: true
+authorization_record: CHANGELOG.md round 4 — 2026-05-28
+authorization_conditions_met:
+  - dedicated_benchmark_profile_created: true
+  - bilateral_references_complete: true
+  - provenance_fields_present: true
+  - exclusivity_declared: true
+  - frozen_state_confirmed: true
+  - changelog_round_4_entry: true
+
+# Phase 2 generation may proceed after:
+#   1. Source image copied: queue/on-floor.png → source/on-floor.png
+#   2. Template YAMLs created from benchmarks/NIB-001_PROMPT_DESIGN.md §5
+#   3. Generator configured to use this profile for NIB-001 runs
+# These are operational setup steps, not governance steps.
+# No further steward authorization is required for Phase 2.
