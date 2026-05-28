@@ -1,0 +1,127 @@
+# Carousel Pack Builder — Variation Slots
+#
+# These 4 slots define the carousel arc for every pack.
+# Each slot has a distinct role: together they create natural momentum
+# across the swipe — from approachable opener to editorial closer.
+#
+# Slot order matters. Slot 1 should feel like a "meet the subject" frame;
+# slot 4 should feel like a satisfying visual landing point.
+#
+# Each slot encodes two layers:
+#   — CAMERA DIRECTION: physical camera position, lens feel, body orientation,
+#     compositional note. This is what the photographer actually decides.
+#   — EMOTIONAL REGISTER: the mood and feeling the frame should produce.
+#
+# All prompts combine with the shoot profile extracted from the source image,
+# so subject appearance, lighting character, and wardrobe are always preserved.
+
+slots:
+
+  - id: 1
+    label: Natural
+    role: "Carousel opener — warm, direct, approachable"
+    pose: >
+      relaxed natural stance, slight weight shift to one hip,
+      direct soft eye contact with camera, genuine easy expression,
+      arms loose at sides or one hand light on hip
+    framing: >
+      medium shot, waist up, subject centered with breathing room on sides.
+      Camera at eye level, 50mm prime feel, subject body square to camera,
+      centered in frame with equal negative space left and right.
+      Clean readable composition — nothing competes with the face.
+    environment: same setting as source image
+    mood: >
+      warm, approachable, present — the feeling of running into someone
+      you admire at a coffee shop
+    aesthetic_modifier: ""
+
+  - id: 2
+    label: Candid
+    role: "Authentic in-between moment — unguarded, real"
+    pose: >
+      candid, mid-action or transitional moment — looking slightly off-frame
+      to one side, adjusting hair or clothing, or caught mid-laugh or in a
+      soft reflective expression; body turned 30–45 degrees off-camera axis
+    framing: >
+      medium-tight crop, from mid-chest to just above head.
+      Camera at eye level or slightly lower, 35mm wider feel,
+      subject body angled away from camera with face turning back —
+      the "caught mid-turn" composition. Negative space opens in the
+      direction of gaze. Slightly looser, hand-held feel.
+    environment: same setting as source image
+    mood: >
+      authentic, unguarded, in the moment — the frame that makes viewers
+      feel like they're seeing the real person
+    aesthetic_modifier: slightly looser, more photojournalistic feel
+
+  - id: 3
+    label: Editorial
+    role: "Strong, intentional, fashion-forward frame"
+    pose: >
+      confident, deliberate pose with strong body language —
+      hand on hip, weight shifted hard to one leg, or leaning back
+      against a surface; direct gaze or powerful three-quarter profile;
+      deliberate and fashion-aware, nothing accidental
+    framing: >
+      three-quarter body, head to just below knee.
+      Camera slightly below eye level looking up — authority framing.
+      85mm telephoto feel — background compressed, subject isolated.
+      Subject placed on rule-of-thirds vertical line, body angled diagonally
+      across frame, strong leading line through the composition.
+    environment: >
+      same setting but composed from a different angle to reveal more
+      environment or architectural context as a deliberate backdrop
+    mood: >
+      editorial, intentional, quietly powerful — the frame that
+      could run in a magazine
+    aesthetic_modifier: slightly cooler, more contrast, sharper editorial feel
+
+  - id: 4
+    label: Lifestyle
+    role: "Environmental storytelling — subject in their world"
+    pose: >
+      engaged with the environment or a natural activity —
+      walking through the space, reaching for something, looking out a window,
+      or interacting with a surface; body in genuine motion or relaxed
+      environmental relationship, not posed for camera
+    framing: >
+      wider shot, full body or environmental three-quarter, head to feet
+      with significant environment visible around and behind subject.
+      Camera pulled back, 28–35mm feel, subject occupying roughly one-third
+      of the frame with the location filling the rest.
+      Subject as part of a scene rather than isolated against it.
+    environment: >
+      same setting but with substantially more context visible — the room,
+      street, or exterior becomes a supporting character in the frame;
+      architectural details, light sources, and spatial depth are intentional
+    mood: >
+      lifestyle, active, environmental storytelling —
+      the frame that says "this is how she actually lives"
+    aesthetic_modifier: warmer, golden lifestyle editorial tone
+
+
+# ---------------------------------------------------------------------------
+# Future preset packs (Phase 3+)
+# Uncomment and extend to add named aesthetic presets.
+# ---------------------------------------------------------------------------
+
+# presets:
+#
+#   barton_springs_summer:
+#     description: "Outdoor Austin summer lifestyle"
+#     environment_override: "outdoor waterfront, Barton Springs Austin, summer day"
+#     aesthetic_override: "bright, warm, summery, golden hour glow"
+#
+#   rooftop_night:
+#     description: "Urban rooftop at dusk/night"
+#     environment_override: "rooftop terrace, city lights in background, dusk to night"
+#     aesthetic_override: "moody, cinematic, warm artificial light, golden and blue hour"
+#
+#   film_grain:
+#     description: "Film photography aesthetic"
+#     aesthetic_override: "35mm film grain, slightly desaturated, analog warmth, soft halation"
+#
+#   editorial_closeup:
+#     description: "Tight editorial portrait series"
+#     framing_override: "extreme close-up portrait, eyes to collar, intense and intimate"
+#     aesthetic_override: "high-fashion editorial, sharp detail, clean background"

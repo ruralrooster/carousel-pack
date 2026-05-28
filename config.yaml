@@ -1,0 +1,31 @@
+# Carousel Pack Builder — Configuration
+# API keys live in .env, not here.
+
+paths:
+  source: ./source           # Drop source images here
+  output: ./output           # Generated packs appear here
+  processed: ./processed     # Successful source images moved here after pack generation
+  failed: ./failed           # Source images moved here when generation fails/is blocked
+  db: ./processed.db         # SQLite history
+
+generation:
+  model: fal-ai/flux-pro/kontext
+  default_count: 4        # Four-image carousel pack
+  output_format: jpeg
+  aspect_ratio: "3:4"     # Instagram portrait — supported natively by Flux Kontext
+  variations_file: ./templates/variations_env_detail_slot8.yaml
+  blocked_brightness_threshold: 10.0   # Mean brightness 0–255; below this = blocked/invalid image
+  move_source_after_success: true      # Move source → processed/ on successful pack completion
+  move_source_after_failure: true      # Move source → failed/ on generation failure or block
+
+profile:
+  model: gpt-4o           # Vision model for shoot profile extraction
+
+caption:
+  model: gpt-4o           # Model for caption pack generation
+
+# Rough cost estimates for metadata tracking (USD)
+costs:
+  flux_kontext_pro_per_image: 0.06
+  gpt4o_profile_estimate: 0.01
+  gpt4o_caption_estimate: 0.01

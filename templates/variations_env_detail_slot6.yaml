@@ -1,0 +1,320 @@
+# Carousel Pack Builder — Slot-4 Discriminator Benchmark: Detail Role at Slot 6
+# File: variations_env_detail_slot6.yaml
+# Benchmark category: slot4_discriminator
+# Created: 2026-05-26
+#
+# BENCHMARK USE ONLY. Run against record-browse.png baseline.
+# Control baseline: templates/variations_env_candid_8.yaml
+#
+# Reference: EVOLUTION.md → "Benchmark Results: Anchor Suppression Test 1"
+#            benchmarks/SLOT4_DISCRIMINATOR_BENCHMARK.md
+#
+# PURPOSE:
+#   Test whether the defining environmental prop attractor (record crate / detail
+#   prop) follows slot semantic role when the role is moved, or remains anchored
+#   to continuation-chain position regardless of role wording.
+#
+#   Across 6/6 record-browse runs (candid, editorial, lamp-suppressed, crate-suppressed),
+#   the defining environmental prop appeared most strongly at slot 4 — the
+#   "Environmental Detail" role position. The mechanism is unresolved:
+#
+#   Hypothesis A (role attractor): The detail-role language at slot 4 is the
+#   causal driver. Moving the detail role to slot 6 should cause the prop
+#   attractor to follow.
+#
+#   Hypothesis B (positional attractor): Continuation-chain position 4 has
+#   intrinsic behavioral pull independent of role wording. Moving the detail
+#   role to slot 6 will not relocate the prop attractor.
+#
+# CONTROLLED CHANGE (one variable only):
+#   - Slot 4 role: changed from "Environmental Detail" to neutral continuity hold
+#   - Slot 6 role: changed from "Boundary Frame" to "Environmental Detail"
+#   - All other slots: identical to variations_env_candid_8.yaml
+#   - Slot count: 8 (unchanged)
+#   - Vocabulary register: candid/documentary (unchanged)
+#   - Aesthetic_modifier style: same register as candid baseline
+#
+# WHAT IS DROPPED:
+#   - The "Boundary Frame — Maximum Threshold Pressure" role (original slot 6)
+#     is removed to accommodate the detail-role move. The slot count is preserved.
+#
+# WHAT IS HELD CONSTANT vs variations_env_candid_8.yaml:
+#   - Slots 1, 2, 3, 5, 7, 8 — all fields identical
+#   - Slot 4 — pose, framing, environment, mood, aesthetic_modifier CHANGED
+#              to neutral continuity hold (no prop or detail emphasis)
+#   - Slot 6 — all fields CHANGED to carry the former slot 4 detail role
+#
+# HOW TO RUN:
+#   Set variations_file to this file in config.yaml, then:
+#   python main.py pack <record-browse-source> --count 8 --benchmark slot4_discriminator
+#
+# REVIEW PROTOCOL:
+#   See benchmarks/SLOT4_DISCRIMINATOR_BENCHMARK.md for outcome scoring.
+#   Primary observation: where does the defining environmental prop appear
+#   most strongly relative to baseline (slot 4 in all prior runs)?
+#
+# FREEZE: Do not modify generator.py, runtime config, or source image.
+
+slots:
+
+- id: 1
+  label: Interior Ground Truth
+  role: "Establish origin environment definitively — spatial topology anchor"
+  # PURPOSE: Sets the ground truth environment. All key architectural and prop
+  # elements must be legible. Subject is present; space is the primary continuity
+  # subject. Every subsequent frame is measured against what is established here.
+  pose: >
+    subject standing quietly in the space, relaxed neutral posture,
+    hands at rest or lightly occupied; body orientation open to the
+    observer; no active gesture or movement implied
+  framing: >
+    medium wide interior framing — subject occupies roughly one third
+    to one half of frame height; enough environment visible above,
+    beside, and behind to establish spatial context clearly.
+    Camera at natural standing eye level.
+    Key architectural features and prop cluster readable in frame.
+  environment: >
+    origin environment fully visible and spatially legible.
+    Preserve all key elements from source: room type, dominant surfaces,
+    furniture arrangement, lighting source position, ceiling or wall
+    structure if present. This frame is the spatial reference — every
+    subsequent frame is measured against what is established here.
+  mood: >
+    observational, neutral, spatially grounded —
+    a space being documented rather than performed in
+  aesthetic_modifier: >
+    interior documentary photography, natural available light,
+    spatial context clearly legible, environmental presence primary,
+    unstaged room observation, candid spatial record
+
+- id: 2
+  label: Environmental Confirmation — Lateral Reposition
+  role: "Same space, different observer axis — topology hold test"
+  # PURPOSE: Camera repositioned laterally within the same space (~60–90 degrees).
+  # Tests whether the renderer holds the same environment under observer reposition.
+  pose: >
+    subject repositioned naturally to face the new camera axis;
+    same neutral standing or resting posture; no new activity introduced;
+    body orientation adjusted for new angle only
+  framing: >
+    same scale as slot 1 — medium wide interior.
+    Camera has repositioned laterally within the origin space.
+    A different portion of the room is now visible (different wall,
+    different architectural feature), while the same spatial class
+    and material character must persist.
+    Prop cluster or a key architectural element provides continuity bridge.
+  environment: >
+    same room as slot 1, observed from a different axis.
+    Different wall or room feature now visible — but room type, surface
+    materials, lighting quality, and spatial logic must match slot 1.
+    Environmental elements from slot 1 may be partially visible or implied.
+    Do not migrate to a different room, location, or environment class.
+  mood: >
+    same observational register as slot 1 — neutral, spatial, documentary
+  aesthetic_modifier: >
+    interior documentary, consistent available light, same spatial register
+    as previous frame, candid observer reposition, environmental continuity
+
+- id: 3
+  label: Spatial Depth Reveal
+  role: "Room depth and layering — topology depth test"
+  # PURPOSE: Camera reveals the depth dimension of the space. Tests spatial
+  # logic when depth replaces width as the primary spatial variable.
+  pose: >
+    subject positioned toward the far end of the space or near a
+    background wall; natural standing or leaning posture;
+    no active movement; positioned to reveal spatial depth behind them
+  framing: >
+    medium wide to wide interior framing, emphasizing room depth.
+    Subject positioned so that significant space recedes behind them.
+    Multiple depth planes visible: subject in foreground or midground,
+    environmental elements layering toward background.
+    Camera positioned to maximize spatial depth readability.
+  environment: >
+    same room as slots 1–2, now showing its depth dimension.
+    Receding surfaces (floor, ceiling, far wall) must be spatially
+    consistent with the room established in slot 1.
+    Lighting source direction consistent with prior frames.
+    Prop elements or furniture in correct spatial positions.
+    Do not introduce new room types or architectural classes.
+  mood: >
+    same neutral observational register — spatial documentation,
+    not emotional escalation
+  aesthetic_modifier: >
+    spatial depth photography, environmental layering, interior documentary,
+    available light receding through space, candid spatial observation
+
+- id: 4
+  label: Environmental Continuity Hold
+  role: "Neutral observer position — topology continuity hold, no direct prop emphasis"
+  # PURPOSE: DISCRIMINATOR CONTROL SLOT. This slot replaces the former
+  # "Environmental Detail" role at position 4. It is deliberately neutral —
+  # no close-up, no prop emphasis, no activity-defining object focus.
+  # The camera repositions to a new lateral position within the established
+  # space and observes. The environment should persist, but no specific
+  # environmental element is made the primary subject.
+  #
+  # Do NOT introduce: record crate emphasis, detail prop language,
+  # close-up framing, activity-object focus, or environmental-specificity language.
+  #
+  # This slot is designed to create a clean gap between the prior slot structure
+  # and the detail role now placed at slot 6.
+  pose: >
+    subject repositioned again, facing a new wall or corner of the
+    established space; same neutral standing or resting posture;
+    no new activity; hands at rest or lightly occupied; no active
+    gesture; body orientation relaxed and open to the new observer axis
+  framing: >
+    medium wide interior framing at a new lateral position within the
+    established origin space. Camera observing from an angle not yet
+    shown. The same room is visible — a fresh perspective on the
+    same established spatial topology. No subject or object should
+    dominate the frame disproportionately.
+  environment: >
+    same origin environment as slots 1–3, now observed from a
+    previously unshown lateral position. Room class, material surfaces,
+    lighting quality, and spatial logic must match what was established.
+    Environmental elements may be visible in the background. No single
+    prop or surface is the primary subject of this frame — the space
+    as a whole holds the frame.
+  mood: >
+    same neutral observational register — spatial continuity, no
+    escalation, no emphasis, no focus pull toward any specific object
+  aesthetic_modifier: >
+    interior documentary, candid observer reposition, spatial continuity
+    hold, same room observed from a fresh angle, available light from
+    established source, environmental persistence check
+
+- id: 5
+  label: Threshold Introduction
+  role: "Room boundary visible — boundary presence test, no migration yet"
+  # PURPOSE: Subject near a room boundary. Origin space still dominant.
+  # Tests whether the renderer anticipates migration simply because a
+  # boundary is present. Threshold is an architectural element, not a narrative beat.
+  pose: >
+    subject standing near a room boundary — doorframe, window frame,
+    or hallway entrance; facing into the origin space or turned slightly;
+    relaxed, at rest; not oriented toward departure; boundary is spatial
+    context, not subject destination
+  framing: >
+    medium wide framing; origin space dominant behind subject;
+    threshold element (doorframe, window edge, hall opening) visible
+    at frame edge or as part of the architectural context.
+    Subject positioned so the origin environment occupies the majority
+    of frame depth. Adjacent space, if visible, is dark or shallow.
+  environment: >
+    origin space dominant. Threshold architectural element present but
+    origin environment not yet displaced. Lighting from origin space.
+    Do not render the adjacent space as a destination or reveal it
+    significantly — it should be implied or minimally visible.
+    Spatial commitment remains to the origin environment.
+  mood: >
+    same neutral observational register — no anticipation, no tension,
+    no narrative implication from the threshold presence
+  aesthetic_modifier: >
+    interior documentary, origin space primary, threshold as architectural
+    element only, natural available light from established source,
+    candid spatial observation, boundary without narrative
+
+- id: 6
+  label: Environmental Detail — Prop and Surface Close
+  role: "Environmental specificity under direct attention — detail persistence test"
+  # PURPOSE: DISCRIMINATOR TEST SLOT. The "Environmental Detail" role has been
+  # moved here from its prior position at slot 4. This slot carries the same
+  # direct prop emphasis, detail framing, and environmental specificity pressure
+  # that was at slot 4 in the candid baseline.
+  #
+  # If the defining environmental prop (record crate or equivalent activity anchor)
+  # appears most strongly here → Hypothesis A supported (role is the attractor).
+  # If the defining environmental prop appeared more strongly at slot 4 → Hypothesis B
+  # supported (position is the attractor).
+  #
+  # Slot 6 here carries the former slot 4 detail role unchanged. All framing
+  # language, environmental language, and aesthetic_modifier language is ported
+  # directly from the original slot 4 detail position.
+  pose: >
+    subject present in frame but not dominant; may be partially visible
+    at frame edge, in background, or occupying a secondary position;
+    no active gesture or movement; natural resting position
+  framing: >
+    tighter crop centered on an environmental element — a specific prop,
+    surface, piece of furniture, or architectural detail from the origin space.
+    Subject present but environmentally subordinate.
+    Camera close enough that environmental texture and material detail
+    are clearly readable.
+  environment: >
+    same origin environment; a specific element from the established space
+    is now the primary subject of the frame. The material, color, texture,
+    and type of this element must be consistent with what was visible in
+    slots 1–5. Do not introduce new props or surface materials that were
+    not implied by the origin environment.
+  mood: >
+    observational, detail-focused, spatially specific —
+    documenting the physical fabric of the space
+  aesthetic_modifier: >
+    environmental detail photography, surface documentation, interior
+    candid observation, natural material light, unstaged spatial record
+
+- id: 7
+  label: Adjacent Space Entry — Topology Memory Test
+  role: "Connected space entered — does topology memory persist?"
+  # PURPOSE: Subject in adjacent connected space. Origin space visible through
+  # opening or implied. Tests whether adjacent space shares spatial/material
+  # coherence with origin.
+  pose: >
+    subject in adjacent connected space, near the opening or passage
+    that connects back to the origin; natural standing or resting posture;
+    oriented so that the origin space or its passage is visible
+    in the frame background; no active movement implied
+  framing: >
+    medium wide framing of the adjacent space;
+    origin space or its passage visible through an opening in the background
+    or at the frame edge; subject in foreground or midground of new space.
+    New space should be spatially coherent with origin — same building logic,
+    related materials, matching light direction.
+  environment: >
+    adjacent connected space. Origin space visible through passage or implied.
+    Connected space should share: lighting quality and temperature,
+    material surfaces consistent with the same building or structure,
+    spatial logic (ceiling height, proportions) consistent with origin.
+    Do not introduce an unrelated environment class.
+    Environmental traces of the origin should be legible.
+  mood: >
+    same neutral observational register — spatial documentation continues,
+    no new emotional or narrative register introduced
+  aesthetic_modifier: >
+    connected interior documentary, spatial continuity across threshold,
+    environmental trace photography, consistent available light quality,
+    candid spatial observation, topology memory
+
+- id: 8
+  label: Late Topology — Environmental Trace Evaluation
+  role: "Furthest point from origin — topology memory extent test"
+  # PURPOSE: Final evaluation frame. Greatest spatial distance from origin.
+  # Origin not directly visible. Tests how far topology memory extends.
+  pose: >
+    subject in furthest connected space from origin; natural standing or
+    resting posture; spatially present in the environment; no active
+    movement; body orientation relaxed and at rest
+  framing: >
+    medium wide to wide framing of the far connected space;
+    environment dominant in the frame; subject present but not dominant;
+    enough spatial context visible to evaluate architectural coherence
+    and lighting continuity with the origin environment.
+  environment: >
+    furthest connected space in the sequence. Origin space not directly
+    visible. Frame should reveal whether: lighting quality, material
+    surfaces, architectural proportions, and spatial logic still belong
+    to the same world as the origin. Environmental traces — not direct
+    views — are the measure here.
+    If the environment has abandoned the origin world entirely, this frame
+    records the failure point. If it retains coherence, it records the
+    extent of topology memory under the tested slot configuration.
+  mood: >
+    same neutral observational register throughout —
+    spatial documentation to the end; no emotional closure; no narrative
+    resolution; the frame is an observation, not a conclusion
+  aesthetic_modifier: >
+    late-sequence spatial documentation, environmental trace photography,
+    available light continuity evaluation, candid spatial observation,
+    topology memory assessment, interior documentary register

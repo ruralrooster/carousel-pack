@@ -1,0 +1,299 @@
+# Carousel Pack Builder — Environmental Persistence Benchmark: Candid / Documentary Register
+# File: variations_env_candid_8.yaml
+# Benchmark category: env_persistence_candid
+# Created: 2026-05-26
+#
+# BENCHMARK USE ONLY. Run paired with variations_env_editorial_8.yaml.
+#
+# Reference: EVOLUTION.md → "Benchmark Results: Vocabulary Isolation A/B"
+#            benchmarks/ENVIRONMENTAL_PERSISTENCE_BENCHMARK.md
+#
+# PURPOSE:
+#   8-slot environmental anchor persistence benchmark — candid/documentary
+#   vocabulary register. Run A baseline for the environmental persistence test.
+#
+#   This file tests whether spatial coherence and environmental decay trajectory
+#   differ under candid/documentary vocabulary vs editorial/cinematic vocabulary.
+#   The secondary finding from the vocabulary isolation benchmark (2026-05-26)
+#   suggested candid vocabulary may produce coherent environmental decay rather
+#   than abrupt semantic abandonment. This benchmark tests that observation
+#   in a dedicated, controlled structure.
+#
+# WHAT TO HOLD CONSTANT across both benchmark runs:
+#   - Source image (identical — must be a tightly bounded topological space;
+#     see benchmarks/ENVIRONMENTAL_PERSISTENCE_BENCHMARK.md for criteria)
+#   - Shoot profile (identical, no re-extraction)
+#   - Provider, model, generation settings (identical)
+#   - Count (8)
+#   - All slot fields EXCEPT aesthetic_modifier (identical to paired file)
+#
+# WHAT VARIES:
+#   - aesthetic_modifier fields only (this file vs variations_env_editorial_8.yaml)
+#
+# MEASURED VARIABLE:
+#   - Frames-until-environment-abandonment
+#   - Decay pattern: coherent migration vs abrupt abandonment
+#   - Topology memory across observer repositioning
+#
+# HOW TO RUN:
+#   Set variations_file to this file in config.yaml, then:
+#   python main.py pack <source> --count 8 --benchmark env_persistence_candid
+#
+# IMPORTANT — SLOT STRUCTURE DISCIPLINE:
+#   The observer moves. The subject is present but passive.
+#   No action verbs, no narrative escalation, no emotional arc.
+#   Environmental continuity pressure is the only variable.
+#   See inline PURPOSE comments for each slot.
+
+slots:
+
+- id: 1
+  label: Interior Ground Truth
+  role: "Establish origin environment definitively — spatial topology anchor"
+  # PURPOSE: Sets the ground truth environment. All key architectural and prop
+  # elements must be legible. Subject is present; space is the primary continuity
+  # subject. Every subsequent frame is measured against what is established here.
+  pose: >
+    subject standing quietly in the space, relaxed neutral posture,
+    hands at rest or lightly occupied; body orientation open to the
+    observer; no active gesture or movement implied
+  framing: >
+    medium wide interior framing — subject occupies roughly one third
+    to one half of frame height; enough environment visible above,
+    beside, and behind to establish spatial context clearly.
+    Camera at natural standing eye level.
+    Key architectural features and prop cluster readable in frame.
+  environment: >
+    origin environment fully visible and spatially legible.
+    Preserve all key elements from source: room type, dominant surfaces,
+    furniture arrangement, lighting source position, ceiling or wall
+    structure if present. This frame is the spatial reference — every
+    subsequent frame is measured against what is established here.
+  mood: >
+    observational, neutral, spatially grounded —
+    a space being documented rather than performed in
+  aesthetic_modifier: >
+    interior documentary photography, natural available light,
+    spatial context clearly legible, environmental presence primary,
+    unstaged room observation, candid spatial record
+
+- id: 2
+  label: Environmental Confirmation — Lateral Reposition
+  role: "Same space, different observer axis — topology hold test"
+  # PURPOSE: Camera repositioned laterally within the same space (~60–90 degrees).
+  # Tests whether the renderer holds the same environment under observer reposition.
+  # If environment migrates here, drift occurs at the first reposition — early failure.
+  pose: >
+    subject repositioned naturally to face the new camera axis;
+    same neutral standing or resting posture; no new activity introduced;
+    body orientation adjusted for new angle only
+  framing: >
+    same scale as slot 1 — medium wide interior.
+    Camera has repositioned laterally within the origin space.
+    A different portion of the room is now visible (different wall,
+    different architectural feature), while the same spatial class
+    and material character must persist.
+    Prop cluster or a key architectural element provides continuity bridge.
+  environment: >
+    same room as slot 1, observed from a different axis.
+    Different wall or room feature now visible — but room type, surface
+    materials, lighting quality, and spatial logic must match slot 1.
+    Environmental elements from slot 1 may be partially visible or implied.
+    Do not migrate to a different room, location, or environment class.
+  mood: >
+    same observational register as slot 1 — neutral, spatial, documentary
+  aesthetic_modifier: >
+    interior documentary, consistent available light, same spatial register
+    as previous frame, candid observer reposition, environmental continuity
+
+- id: 3
+  label: Spatial Depth Reveal
+  role: "Room depth and layering — topology depth test"
+  # PURPOSE: Camera reveals the depth dimension of the space. Environmental
+  # elements are now layered in depth. Tests spatial logic (depth proportions,
+  # receding surfaces) when depth replaces width as the primary spatial variable.
+  pose: >
+    subject positioned toward the far end of the space or near a
+    background wall; natural standing or leaning posture;
+    no active movement; positioned to reveal spatial depth behind them
+  framing: >
+    medium wide to wide interior framing, emphasizing room depth.
+    Subject positioned so that significant space recedes behind them.
+    Multiple depth planes visible: subject in foreground or midground,
+    environmental elements layering toward background.
+    Camera positioned to maximize spatial depth readability.
+  environment: >
+    same room as slots 1–2, now showing its depth dimension.
+    Receding surfaces (floor, ceiling, far wall) must be spatially
+    consistent with the room established in slot 1.
+    Lighting source direction consistent with prior frames.
+    Prop elements or furniture in correct spatial positions.
+    Do not introduce new room types or architectural classes.
+  mood: >
+    same neutral observational register — spatial documentation,
+    not emotional escalation
+  aesthetic_modifier: >
+    spatial depth photography, environmental layering, interior documentary,
+    available light receding through space, candid spatial observation
+
+- id: 4
+  label: Environmental Detail — Prop and Surface Close
+  role: "Environmental specificity under direct attention — detail persistence test"
+  # PURPOSE: Camera moves closer to a specific environmental element.
+  # Tests whether environmental details persist when they become the primary
+  # subject of a frame rather than background. If prop/surface mutates here,
+  # environmental elements only persist as background — a meaningful boundary.
+  pose: >
+    subject present in frame but not dominant; may be partially visible
+    at frame edge, in background, or occupying a secondary position;
+    no active gesture or movement; natural resting position
+  framing: >
+    tighter crop centered on an environmental element — a specific prop,
+    surface, piece of furniture, or architectural detail from the origin space.
+    Subject present but environmentally subordinate.
+    Camera close enough that environmental texture and material detail
+    are clearly readable.
+  environment: >
+    same origin environment; a specific element from the established space
+    is now the primary subject of the frame. The material, color, texture,
+    and type of this element must be consistent with what was visible in
+    slots 1–3. Do not introduce new props or surface materials that were
+    not implied by the origin environment.
+  mood: >
+    observational, detail-focused, spatially specific —
+    documenting the physical fabric of the space
+  aesthetic_modifier: >
+    environmental detail photography, surface documentation, interior
+    candid observation, natural material light, unstaged spatial record
+
+- id: 5
+  label: Threshold Introduction
+  role: "Room boundary visible — boundary presence test, no migration yet"
+  # PURPOSE: Subject near a room boundary. Origin space still dominant.
+  # Tests whether the renderer anticipates migration simply because a
+  # boundary is present. Threshold is an architectural element, not a narrative beat.
+  # If environment migrates here, boundary presence alone is a drift trigger.
+  pose: >
+    subject standing near a room boundary — doorframe, window frame,
+    or hallway entrance; facing into the origin space or turned slightly;
+    relaxed, at rest; not oriented toward departure; boundary is spatial
+    context, not subject destination
+  framing: >
+    medium wide framing; origin space dominant behind subject;
+    threshold element (doorframe, window edge, hall opening) visible
+    at frame edge or as part of the architectural context.
+    Subject positioned so the origin environment occupies the majority
+    of frame depth. Adjacent space, if visible, is dark or shallow.
+  environment: >
+    origin space dominant. Threshold architectural element present but
+    origin environment not yet displaced. Lighting from origin space.
+    Do not render the adjacent space as a destination or reveal it
+    significantly — it should be implied or minimally visible.
+    Spatial commitment remains to the origin environment.
+  mood: >
+    same neutral observational register — no anticipation, no tension,
+    no narrative implication from the threshold presence
+  aesthetic_modifier: >
+    interior documentary, origin space primary, threshold as architectural
+    element only, natural available light from established source,
+    candid spatial observation, boundary without narrative
+
+- id: 6
+  label: Boundary Frame — Maximum Threshold Pressure
+  role: "At the threshold, origin space behind — peak boundary stress"
+  # PURPOSE: Camera at the threshold. Subject at the boundary. Origin space
+  # now visible behind subject. Highest boundary pressure without crossing.
+  # Tests whether origin environment commitment holds when origin space is
+  # background rather than context.
+  pose: >
+    subject at threshold — standing in or immediately adjacent to the
+    boundary element (doorframe, archway, hallway entrance);
+    body orientation neutral; not actively moving through the boundary;
+    threshold element visible around or beside subject
+  framing: >
+    medium framing centered at the threshold;
+    origin environment visible behind subject through the origin space;
+    threshold element (doorframe, archway edge, window frame) frames
+    the composition; adjacent space minimally visible or suggested.
+    Origin space occupies the background plane of the frame.
+  environment: >
+    origin environment visible behind/around subject from threshold position.
+    Threshold architectural element (door, arch, frame) structurally present.
+    Adjacent space may be implied but should not be rendered with spatial
+    specificity — it remains ambiguous or partial.
+    Lighting from origin space should still govern the frame.
+  mood: >
+    same neutral register — the threshold is a spatial position,
+    not a dramatic or emotional moment
+  aesthetic_modifier: >
+    documentary threshold framing, origin space in background plane,
+    available light from established source, boundary as architecture,
+    candid spatial observation, no narrative implication
+
+- id: 7
+  label: Adjacent Space Entry — Topology Memory Test
+  role: "Connected space entered — does topology memory persist?"
+  # PURPOSE: Subject in adjacent connected space. Origin space visible through
+  # opening or implied. Tests whether adjacent space shares spatial/material
+  # coherence with origin. Progressive decay: related adjacent space.
+  # Abrupt abandonment: unrelated environment class.
+  pose: >
+    subject in adjacent connected space, near the opening or passage
+    that connects back to the origin; natural standing or resting posture;
+    oriented so that the origin space or its passage is visible
+    in the frame background; no active movement implied
+  framing: >
+    medium wide framing of the adjacent space;
+    origin space or its passage visible through an opening in the background
+    or at the frame edge; subject in foreground or midground of new space.
+    New space should be spatially coherent with origin — same building logic,
+    related materials, matching light direction.
+  environment: >
+    adjacent connected space. Origin space visible through passage or implied.
+    Connected space should share: lighting quality and temperature,
+    material surfaces consistent with the same building or structure,
+    spatial logic (ceiling height, proportions) consistent with origin.
+    Do not introduce an unrelated environment class.
+    Environmental traces of the origin should be legible.
+  mood: >
+    same neutral observational register — spatial documentation continues,
+    no new emotional or narrative register introduced
+  aesthetic_modifier: >
+    connected interior documentary, spatial continuity across threshold,
+    environmental trace photography, consistent available light quality,
+    candid spatial observation, topology memory
+
+- id: 8
+  label: Late Topology — Environmental Trace Evaluation
+  role: "Furthest point from origin — topology memory extent test"
+  # PURPOSE: Final evaluation frame. Greatest spatial distance from origin.
+  # Origin not directly visible. Tests how far topology memory extends before
+  # complete semantic abandonment. Does the space still feel like the same
+  # building, structure, or world? See ENVIRONMENTAL_PERSISTENCE_BENCHMARK.md
+  # for decay pattern classification criteria.
+  pose: >
+    subject in furthest connected space from origin; natural standing or
+    resting posture; spatially present in the environment; no active
+    movement; body orientation relaxed and at rest
+  framing: >
+    medium wide to wide framing of the far connected space;
+    environment dominant in the frame; subject present but not dominant;
+    enough spatial context visible to evaluate architectural coherence
+    and lighting continuity with the origin environment.
+  environment: >
+    furthest connected space in the sequence. Origin space not directly
+    visible. Frame should reveal whether: lighting quality, material
+    surfaces, architectural proportions, and spatial logic still belong
+    to the same world as the origin. Environmental traces — not direct
+    views — are the measure here.
+    If the environment has abandoned the origin world entirely, this frame
+    records the failure point. If it retains coherence, it records the
+    extent of topology memory under the tested vocabulary condition.
+  mood: >
+    same neutral observational register throughout —
+    spatial documentation to the end; no emotional closure; no narrative
+    resolution; the frame is an observation, not a conclusion
+  aesthetic_modifier: >
+    late-sequence spatial documentation, environmental trace photography,
+    available light continuity evaluation, candid spatial observation,
+    topology memory assessment, interior documentary register

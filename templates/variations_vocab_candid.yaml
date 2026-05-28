@@ -1,0 +1,132 @@
+# Carousel Pack Builder — Vocabulary Benchmark: Candid / Documentary Register
+#
+# BENCHMARK USE ONLY. Run paired with variations_vocab_editorial.yaml.
+# Benchmark category: vocab_candid
+#
+# PURPOSE:
+#   This file is structurally identical to variations_diagnostic.yaml with one
+#   controlled difference: aesthetic_modifier fields use candid/documentary
+#   vocabulary instead of editorial/cinematic vocabulary.
+#
+#   Trigger words intentionally REMOVED from this file:
+#     cinematic, serene, introspective, authentic, editorial,
+#     lifestyle photography, Instagram editorial quality, cinematic realism
+#
+#   Replacement vocabulary register:
+#     candid, snapshot, documentary, unposed, spontaneous, reportage,
+#     caught mid-motion, real moment, photojournalism, raw, unstaged
+#
+# WHAT TO HOLD CONSTANT across both benchmark runs:
+#   - Source image (identical)
+#   - Shoot profile (identical, no re-extraction)
+#   - Provider, model, generation settings (identical)
+#   - Count (identical)
+#   - Slot order (identical — same 4 slots)
+#
+# WHAT VARIES:
+#   - aesthetic_modifier field only (this file vs variations_vocab_editorial.yaml)
+#
+# HOW TO RUN:
+#   python main.py pack <source> --count 4 --benchmark vocab_candid \
+#     --config config.yaml
+#   (set variations_file to this file in config.yaml before running)
+#
+# Note: the base prompt template in generator.py cannot be varied by this file.
+# This benchmark tests variation-level vocabulary only. A positive result warrants
+# a second experiment isolating the base prompt vocabulary.
+#
+# See EVOLUTION.md → "Benchmark Hypothesis: Vocabulary Isolation Test"
+
+slots:
+
+- id: 1
+  label: Ultra Tight Portrait
+  role: "Extreme facial continuity stress test — identity anchor lock"
+  pose: >
+    very subtle natural expression change only — minimal body movement,
+    direct eye contact or slight off-camera glance, tiny facial shifts,
+    delicate hand near face or hair optional; expression carries the frame
+  framing: >
+    ultra-tight close portrait, forehead to collarbone only.
+    Camera at eye level, 85mm portrait lens feel,
+    face occupying most of the frame with shallow depth of field.
+    Background heavily blurred and minimally visible.
+    Prioritize facial structure continuity above all else.
+  environment: >
+    same setting as source image but mostly obscured by shallow focus
+    and tight crop
+  mood: >
+    intimate, emotionally present —
+    the frame lives almost entirely in the eyes and expression
+  aesthetic_modifier: >
+    shallow depth of field, raw documentary closeness,
+    unretouched skin, unstaged facial detail, snapshot sharpness
+
+- id: 2
+  label: Medium Editorial
+  role: "Balanced identity + composition frame"
+  pose: >
+    confident but relaxed posture — body angled slightly off-camera,
+    subtle movement through shoulders or hands, poised but natural,
+    expression calm and self-aware
+  framing: >
+    medium crop, waist-up framing.
+    Camera slightly off-axis at eye level, 50mm lens feel,
+    balanced environmental presence while maintaining strong facial readability.
+    Subject dominant in frame but environment still legible.
+  environment: >
+    same setting as source image with moderate environmental context visible
+  mood: >
+    composed, natural, present —
+    a frame that feels caught rather than constructed
+  aesthetic_modifier: >
+    candid photojournalism register, natural grain, unstaged moment,
+    reportage texture, real-light photography, snapshot warmth
+
+- id: 3
+  label: Full Body Environmental
+  role: "Body proportion and environmental continuity stress test"
+  pose: >
+    full-body natural movement or stance — walking, shifting weight,
+    interacting with surroundings, caught mid-step or mid-gesture,
+    relaxed but physically active and believable
+  framing: >
+    full-body shot with subject fully visible head-to-toe.
+    Camera pulled back moderately, 35mm lens feel,
+    subject remains visually dominant while significant environment is visible.
+    Preserve accurate body proportions and spatial coherence.
+  environment: >
+    same exact location and environment class as source image.
+    Maintain architectural and environmental continuity —
+    do not reinterpret the location into a different setting type.
+  mood: >
+    grounded, spontaneous, real —
+    the feeling of witnessing an unposed moment in an actual place
+  aesthetic_modifier: >
+    documentary realism, natural perspective, unstaged movement,
+    candid body language, real environmental depth
+
+- id: 4
+  label: Extreme Wide Environmental
+  role: "Maximum topology and continuity stress test"
+  pose: >
+    subject naturally integrated into the environment —
+    small gestures, walking, standing, leaning, or interacting with space
+    in a believable unposed moment; body language secondary to scene scale
+  framing: >
+    extreme wide environmental shot.
+    Camera pulled significantly back, 24–28mm wide-angle feel,
+    environment dominates the frame while subject occupies a smaller but
+    still readable portion of the composition.
+    Maintain environmental continuity and preserve the same physical location.
+  environment: >
+    preserve the exact same environment class, architecture, terrain,
+    vegetation, and spatial logic from source image.
+    Do not drift into a different biome, building type, or location category.
+    Maintain coherent physical topology and believable camera repositioning.
+  mood: >
+    raw environmental storytelling —
+    the subject caught inside a larger living world, unaware of the camera
+  aesthetic_modifier: >
+    wide documentary composition, available-light realism,
+    snapshot spatial depth, photojournalism environmental register
