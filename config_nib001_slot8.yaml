@@ -1,0 +1,32 @@
+# NIB-001 Template C config override — Detail Role at Slot 8
+# Use with: python main.py pack source/on-floor.png --count 8 --benchmark nib_001 --no-move --regenerate --config config_nib001_slot8.yaml
+# This file is a new config override for NIB-001. It does NOT modify config.yaml (frozen).
+# Only variations_file differs from config.yaml. All other settings are identical.
+
+paths:
+  source: ./source
+  output: ./output
+  processed: ./processed
+  failed: ./failed
+  db: ./processed.db
+
+generation:
+  model: fal-ai/flux-pro/kontext
+  default_count: 4
+  output_format: jpeg
+  aspect_ratio: "3:4"
+  variations_file: ./templates/nib_001_slot8.yaml   # NIB-001 Template C
+  blocked_brightness_threshold: 10.0
+  move_source_after_success: true
+  move_source_after_failure: true
+
+profile:
+  model: gpt-4o
+
+caption:
+  model: gpt-4o
+
+costs:
+  flux_kontext_pro_per_image: 0.06
+  gpt4o_profile_estimate: 0.01
+  gpt4o_caption_estimate: 0.01

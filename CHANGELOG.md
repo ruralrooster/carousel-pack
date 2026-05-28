@@ -249,4 +249,56 @@ Full clearance record: `benchmarks/NIB-001_PROMPT_AUDIT.md`
 
 ---
 
+## 2026-05-28 (round 6)
+
+**[add]** `benchmarks/NIB-001_RUN_SHEET.md` — exact 12 generation commands in sequence order.
+
+```
+document:       NIB-001_RUN_SHEET.md
+location:       benchmarks/
+benchmark_id:   NIB-001
+date:           2026-05-28
+author:         Orchestration Agent
+```
+
+**Deliverables produced:**
+
+**1. Per-template config override files created (new files, config.yaml unchanged):**
+
+```
+config_nib001_slot4.yaml  — Template A override (variations_file → nib_001_slot4.yaml)
+config_nib001_slot6.yaml  — Template B override (variations_file → nib_001_slot6.yaml)
+config_nib001_slot8.yaml  — Template C override (variations_file → nib_001_slot8.yaml)
+```
+
+All three are new files. `config.yaml` is frozen and was not modified.
+
+**2. Run sheet created: `benchmarks/NIB-001_RUN_SHEET.md`**
+
+Contents:
+- 12 exact generation commands in sequence order (runs 1–12)
+- Pre-execution checklist
+- Operating instructions (4 rules: sequential only, no frame review during generation, halt on failure, no reruns after review begins)
+- Post-run directory rename map: `on-floor_pack/` through `on-floor_pack_v12/` → NIB-001 run IDs
+- Frame review entry condition checklist
+- Full run summary table with flag notes, config, and expected output per run
+
+**Run 1 flag note:** Does not use `--regenerate` (output directory does not yet exist). Runs 2–12 use `--regenerate`.
+
+**All runs use `--no-move`** to prevent source image from being consumed between runs.
+
+**Frozen state — confirmed unchanged from Round 5:**
+
+- `generator.py` — unmodified ✓
+- `providers/` — unmodified ✓
+- `config.yaml` — unmodified ✓
+- `templates/` (existing files) — unmodified ✓
+- NIB-001 template YAMLs — unmodified since Round 5 creation ✓
+
+**No generation has occurred. This entry records run sheet creation only.**
+
+**NIB-001 Phase 2 generation is ready to execute per `benchmarks/NIB-001_RUN_SHEET.md`.**
+
+---
+
 *This file was created 2026-05-28 to track project-level changes. Prior benchmark work is recorded in `EVOLUTION.md` and the individual benchmark documents under `benchmarks/`.*
