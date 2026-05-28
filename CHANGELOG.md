@@ -301,4 +301,59 @@ Contents:
 
 ---
 
+## 2026-05-28 (round 7)
+
+**[update]** NIB-001 Phase 2 generation complete. Review gate open.
+
+```
+benchmark_id:       NIB-001
+event:              Phase 2 generation complete
+date:               2026-05-28
+author:             Orchestration Agent
+total_runs:         12
+total_frames:       96
+frame_review:       NOT BEGUN
+```
+
+**Generation completed:**
+
+- All 12 NIB-001 runs executed sequentially per `benchmarks/NIB-001_RUN_SHEET.md`
+- 96 frames generated (12 runs × 8 frames per run)
+- No run errors, no reruns
+- Parallel execution: none (sequential only, per operating instructions)
+
+**Source image status:**
+
+- `source/on-floor.png` — present after generation (`--no-move` flag used on all runs)
+- `queue/on-floor.png` — canonical copy unchanged
+
+**Output directories:**
+
+- Generator produced: `output/on-floor_pack/` through `output/on-floor_pack_v12/`
+- Renamed per `benchmarks/NIB-001_RUN_SHEET.md` rename map
+- Final directories: `output/nib_slot4_A1/` through `output/nib_slot8_A2/`
+
+**Frozen runtime — confirmed unchanged during generation:**
+
+- `generator.py` — unmodified ✓
+- `providers/` — unmodified ✓
+- `config.yaml` — unmodified ✓
+- Pre-existing `templates/` files — unmodified ✓
+
+**Frame review status:**
+
+- No output directory opened for visual inspection
+- No frame assessed for arch presence or any other feature
+- `EVOLUTION.md` not consulted since generation began
+
+**Generation record:** `benchmarks/NIB-001_GENERATION_RECORD.md` — complete run table, frame counts, operational notes, review gate checklist.
+
+**Review gate: OPEN.**
+
+All pre-review conditions are met. Frame review may begin per `NEUTRAL_TEMPLATE_ISOLATION_BENCHMARK.md` §6.
+
+**Hard requirement active:** Raw verdict must be written from direct observation before `EVOLUTION.md` is consulted (§6g). This requirement is not waivable.
+
+---
+
 *This file was created 2026-05-28 to track project-level changes. Prior benchmark work is recorded in `EVOLUTION.md` and the individual benchmark documents under `benchmarks/`.*
