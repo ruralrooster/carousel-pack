@@ -9,6 +9,29 @@ Research findings are recorded in `EVOLUTION.md`. This log records what changed 
 
 ---
 
+## 2026-05-29 (round 8)
+
+**[add]** `benchmarks/NIB-001_ARCHIVE_CONFIRMATION.md` — archive gate resolved.
+
+```
+document:     benchmarks/NIB-001_ARCHIVE_CONFIRMATION.md
+created:      2026-05-29
+archive_path: archives/nib_001/nib_001_outputs_2026-05-28.zip
+archive_size: 26M
+commit:       c7ffdd5
+frame_count:  96
+verified:     true
+```
+
+**Context:** `gate_pulse.sh` v1.0.0 correctly emitted `[ARCHIVE_REQUIRED]` on first run —
+the ZIP existed and was committed (`c7ffdd5`) but no archive confirmation record existed.
+This document is the confirmation record. Its presence resolves the `ARCHIVE_REQUIRED` gate.
+
+**Gate state after this record:** `nib001_archive_confirmed` condition satisfied.
+`ARCHIVE_REQUIRED` clears on next `gate_pulse.sh` run.
+
+---
+
 ## 2026-05-28 (round 1)
 
 **[approval]** `NIB-001` — `NEUTRAL_TEMPLATE_ISOLATION_BENCHMARK.md` approved for governed execution.
