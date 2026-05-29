@@ -2,8 +2,9 @@
 
 **Benchmark ID:** `NIB-001`  
 **Version:** 1.0.0  
-**Status:** `approved`  
+**Status:** `completed`  
 **Approval date:** 2026-05-28  
+**Completion date:** 2026-05-29  
 **Approver:** JJ / steward  
 **Benchmark class:** Isolation test  
 **Created:** 2026-05-28  
@@ -428,4 +429,4 @@ NEUTRAL_TEMPLATE_ISOLATION_BENCHMARK.md  ← this document
 
 ---
 
-*Document status: approved. Phase 2 generation authorized per CHANGELOG.md round 4. See `characters/_benchmarks/nib_001/profile.yaml` for execution context and frozen-state confirmation.*
+*Document status: completed. Phase 2 generation authorized per CHANGELOG.md round 4. EVOLUTION.md registration complete per CHANGELOG.md round 10. See `characters/_benchmarks/nib_001/profile.yaml` for execution context and frozen-state confirmation.*

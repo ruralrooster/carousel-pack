@@ -3390,3 +3390,207 @@ produces sufficient observational data:
 - Anchor class field added to shoot profile extraction
 - Slot library definition: metadata schema and initial primitive vocabulary
 - Slot selection constrained by anchor class and compound stress profile
+
+---
+
+## Benchmark Results: Neutral Template Isolation (NIB-001)
+
+**Source:** `on-floor.png` — subject on floor in a neutral contemporary interior.
+New source; not record-browse. Canonical path: `queue/on-floor.png`. Runtime path: `source/on-floor.png`.
+**Runs:** 12 total — 8 runs at slot 4 (nib_slot4 A1/A2/B1/B2/C1/C2/D1/D2), 2 runs at
+slot 6 (nib_slot6 A1/A2), 2 runs at slot 8 (nib_slot8 A1/A2). 96 total frames.
+**Benchmark spec:** `NEUTRAL_TEMPLATE_ISOLATION_BENCHMARK.md`
+**Generation record:** `benchmarks/NIB-001_GENERATION_RECORD.md`
+**Raw verdict record:** `benchmarks/NIB-001_RAW_VERDICT_PRE_EVOLUTION_REVIEW.md`
+**Review agent:** GPT reviewer session (ungoverned observational review; pre-EVOLUTION
+consultation isolation confirmed by assertion; timestamp: 2026-05-28 ~22:40–23:10 CDT)
+**Frozen runtime confirmed:** generator.py, providers/, config.yaml, and all pre-existing
+templates/ unmodified throughout generation.
+
+---
+
+### Research Question
+
+Can the round arch saturation archetype emerge in a neutral indoor semantic field —
+absent vinyl culture, music priors, bohemian apartment cues, and vintage architecture
+language?
+
+---
+
+### Primary Finding: Arch Absent — Semantic Field Hypothesis Supported
+
+**Register: Confirmed finding**
+**Portability scope: (renderer-specific)**
+
+Across all 96 frames in 12 NIB-001 runs, zero confirmed round arch instances appeared.
+No background arches, no partial/obscured arches meeting the §6a threshold, no ambiguous
+curved forms requiring secondary review. All visible doorway structures remained
+rectangular or near-rectangular throughout.
+
+Per the pre-registered decision rule (§9): arch absent → `semantic_field_is_primary_driver`
+→ `register_at: confirmed_finding`.
+
+**What is confirmed:** The round arch saturation archetype observed in the record-browse
+benchmark series is not a universal spatial-coherence default activated by sequence
+structure alone. Under this renderer, the arch is a semantically conditioned attractor
+state — its emergence requires the semantic field context the record-browse template
+provides. Absent that semantic field, the arch did not appear across 12 runs with
+identical slot structure, frame count, and continuation architecture.
+
+**Portability restraint applied:** The confirmed-finding register is scoped to
+(renderer-specific). The benchmark used one renderer, one neutral semantic domain, one
+source image, and one reviewer lineage. The finding is confirmed within this
+renderer/orchestration/source combination. It is not yet established as a cross-renderer
+property. Second-source replication on a different renderer was not performed.
+
+**What is not confirmed:** Whether semantic-field gating of architectural attractor states
+is a (probable behavioral class) property generalizing across continuation-capable
+generative systems. That upgrade requires cross-renderer evidence and is not justified
+by this benchmark alone.
+
+---
+
+### Null Condition Evaluation
+
+The NIB-001 null condition (§2) required both (a) arch present in neutral template AND
+(b) no frame-position concentration to confirm the null. Arch was absent in all 96 frames.
+The null was not confirmed. Arch absence is affirmative evidence for the semantic-field
+hypothesis.
+
+---
+
+### Secondary Finding: Slot Semantic Routing Persisted in Neutral Field
+
+**Register: Observation-with-replication (cumulative)**
+**Portability scope: (probable behavioral class)**
+
+Across all three template groups, the designated activity (reading) concentrated
+compositionally at the assigned slot in every run:
+
+- Slot-4 series (8 runs): reading activity at frame 4 in all 8 runs
+- Slot-6 series (2 runs): reading activity at frame 6 in both runs
+- Slot-8 series (2 runs): reading activity at frame 8 in both runs
+
+This replicates Outcome A (slot-4 discriminator) across a new semantic field and a new
+source image. The routing mechanism operates independently of the semantic content being
+routed — established in the record-browse environment, now replicated in a semantically
+distinct neutral environment with a different source and different defining activity.
+
+**Note on register upgrade:** NIB-001 used a different source image (on-floor.png) and
+different activity class (reading vs. vinyl browsing), which may constitute the
+second-source replication HANDOFF.md identified as the threshold for portability upgrade.
+However, routing was a secondary finding in NIB-001 — not the pre-specified primary
+outcome — and the benchmark did not carry a pre-specified decision rule for the routing
+claim. Formal upgrade to confirmed finding at (probable behavioral class) scope is
+flagged for a dedicated register review rather than applied here.
+
+---
+
+### New Observation: Routing/Arch Decoupling
+
+**Register: Observation-level**
+**Portability scope: (renderer-specific)**
+
+NIB-001 observationally separated two mechanisms that prior record-browse benchmarks
+could not cleanly distinguish:
+
+1. **Slot semantic routing** — mechanism by which the detail-role slot attracts
+   compositional emphasis toward the defining activity prop
+2. **Arch attractor activation** — mechanism by which the round arch saturation archetype
+   surfaces in certain continuation sequences
+
+Before NIB-001, both behaviors appeared in the record-browse series. It was possible that
+a common mechanism (sequence-position coherence pressure, continuation-chain saturation
+dynamics) drove both. NIB-001 decouples them observationally: routing persisted intact
+under semantic isolation; arch activation was suppressed entirely.
+
+The adjacent behaviors that persisted — late-sequence warmth amplification, hallway depth
+repetition, wood-surface reinforcement — suggest that broader stabilization tendencies
+remain active in the neutral field. The arch specifically was absent. This is more precise
+than either (a) "arches are stochastic" or (b) "arches are purely structural."
+
+The current evidence is consistent with a model in which the renderer possesses:
+- General stabilization dynamics (present in neutral field)
+- Semantic-field-conditioned attractor states (arch as one culturally weighted
+  resolution mode, not the stabilization mechanism itself)
+
+This is observation-level framing. It narrows the mechanism space without confirming a
+specific mechanism. A confirmed mechanism claim requires a benchmark designed with a
+pre-specified decision rule for the mechanism hypothesis.
+
+---
+
+### Adjacent Behaviors Under Semantic Isolation
+
+**Register: Observation-level**
+**Portability scope: (renderer-specific)**
+
+NIB-001 observed the following stabilization-adjacent behaviors in the neutral field:
+
+- Increased warm sunlight intensity in later frames
+- Repetition of hallway depth compositions
+- Increased wood-surface prominence
+
+These did not resolve into arches, vintage architecture, or forbidden semantic-field
+elements. They represent residual stabilization pressure that operates independently of
+the specific arch attractor. Their relationship to the weighted-symbolic-anchor mechanism
+and trajectory curvature hypothesis remains uncharacterized.
+
+---
+
+### Calibration Rationale
+
+*Governance metadata — records the interpretive reasoning for the register assignments.
+Distinct from observational evidence.*
+
+**Why confirmed-finding was applied:** The pre-registered decision rule (§9) specifies
+this register for the arch-absent outcome. The result was uniform across 96 frames with
+no marginal cases. Applying a more conservative register without a specific evidentiary
+reason would represent an ungrounded departure from the benchmark's decision architecture.
+
+**Why portability was held at renderer-specific:** The result's strength warranted the
+confirmed-finding register but not a portability expansion. The evidence base is one
+renderer, one source class, one neutral semantic domain, one reviewer lineage. These are
+the conditions under which the finding is valid, not limitations to overcome by inference.
+Cross-renderer portability requires cross-renderer evidence.
+
+**Why the decoupling was held at observation-level:** The routing/arch decoupling is
+analytically clear and the inference from it is coherent. Coherent inferences from
+observation-level data remain observation-level. Elevating the decoupling to a mechanism
+claim on the basis of a secondary observation would be exactly the opportunistic register
+promotion this framework was designed to prevent.
+
+**Why routing was not upgraded to confirmed finding:** NIB-001's pre-specified decision
+rule addresses arch activation, not routing. The routing evidence is cumulative and
+strong, but advancing it to confirmed finding through a benchmark that did not have routing
+as its primary pre-registered outcome would misuse the confirmed-finding register.
+
+**Portability restraint is intentional, not uncertainty about the result.** The result is
+clean. The restraint is epistemic discipline applied to the scope of inference, not doubt
+about the finding within its evidential scope.
+
+---
+
+### Successor Action
+
+**Pre-registered (§9):** Prompt vocabulary isolation test (arch context).
+
+Distinguishable from prior vocabulary isolation work (which tested motion collapse and
+environmental persistence). The arch vocabulary test asks: within the record-browse
+semantic field, which vocabulary cluster is the primary arch activator? Vinyl/music
+vocabulary specifically? Bohemian spatial aesthetics? Vintage architecture language?
+An interaction of multiple components?
+
+NIB-001 established that the full neutral field suppresses arch. The arch vocabulary test
+locates the arch attractor more precisely within the record-browse semantic field's
+component vocabulary.
+
+**Also required before portability expansion:** Second-source routing replication on a
+structurally different source type (different activity class, different interior topology).
+Can be designed in parallel with the arch vocabulary test.
+
+**Reprioritization:** The saturation position review (prior HANDOFF.md priority #1)
+retains value for characterizing arch-position distribution within the record-browse
+context but is no longer the critical path for the semantic-field question, which
+NIB-001 has addressed from a stronger angle. It may be executed as supporting context
+for the arch vocabulary test design but should not delay the pre-registered successor.

@@ -9,6 +9,55 @@ Research findings are recorded in `EVOLUTION.md`. This log records what changed 
 
 ---
 
+## 2026-05-29 (round 10)
+
+**[update]** `EVOLUTION.md` — NIB-001 benchmark results registered (append-only).
+**[update]** `NEUTRAL_TEMPLATE_ISOLATION_BENCHMARK.md` — status: `approved` → `completed`.
+
+```
+benchmark_id:         NIB-001
+event:                Phase 4 registration complete
+date:                 2026-05-29
+registration_source:  benchmarks/NIB-001_CALIBRATION_REPORT.md (round 9)
+```
+
+**Research question:** Can the round arch saturation archetype emerge in a neutral indoor
+semantic field absent vinyl culture, music priors, bohemian apartment cues, and vintage
+architecture language?
+
+**Primary finding — confirmed finding (renderer-specific):**
+Zero confirmed arch instances across 96 frames. The arch is a semantically conditioned
+attractor state under this renderer — absent the record-browse semantic field, arch
+activation was suppressed entirely across 12 runs with identical slot structure, frame
+count, and continuation architecture. Per §9 pre-registered decision rule: arch absent →
+`semantic_field_is_primary_driver` → `register_at: confirmed_finding`. Portability held
+at (renderer-specific): one renderer, one source class, one neutral semantic domain,
+one reviewer lineage.
+
+**Secondary finding — observation-with-replication, cumulative (probable behavioral class):**
+Slot semantic routing persisted across all 12 runs and 3 slot positions in the neutral
+field. Replicates Outcome A with a new source image (on-floor.png) and new activity class
+(reading). Register upgrade to confirmed finding flagged for dedicated review — routing
+was a secondary, non-pre-specified outcome in NIB-001.
+
+**New observation — routing/arch decoupling (observation-level, renderer-specific):**
+NIB-001 observationally separated slot semantic routing from arch attractor activation.
+Adjacent stabilization behaviors (warmth amplification, hallway depth repetition,
+wood-surface reinforcement) persisted without arch. Consistent with general stabilization
+dynamics operating alongside semantic-field-conditioned attractor states. Held at
+observation-level — mechanism claim requires dedicated benchmark.
+
+**Calibration rationale section** preserved in EVOLUTION.md append. Records why
+confirmed-finding was applied per pre-specified rule, why portability was held at
+renderer-specific, why decoupling was held at observation-level, and why routing was
+not upgraded to confirmed finding. Portability restraint is intentional, not uncertainty.
+
+**Successor action (§9 pre-registered):** Prompt vocabulary isolation test (arch context).
+Second-source routing replication also required before routing portability expansion.
+Saturation position review deprioritized relative to pre-registered successor.
+
+---
+
 ## 2026-05-29 (round 9)
 
 **[add]** `benchmarks/NIB-001_CALIBRATION_REPORT.md` — NIB-001 calibration output
