@@ -9,6 +9,42 @@ Research findings are recorded in `EVOLUTION.md`. This log records what changed 
 
 ---
 
+## 2026-05-29 (round 9)
+
+**[add]** `benchmarks/NIB-001_CALIBRATION_REPORT.md` — NIB-001 calibration output
+preserved as permanent project artifact.
+
+```
+document:   benchmarks/NIB-001_CALIBRATION_REPORT.md
+created:    2026-05-29
+source:     carousel-pack repository stewardship session (2026-05-29)
+basis:      EVOLUTION.md (3393 lines, full read) + NEUTRAL_TEMPLATE_ISOLATION_BENCHMARK.md
+```
+
+**Context:** The calibration was performed by the stewardship session after raw verdict
+closure. Register assignments, portability scope, successor action, and calibration
+rationale were produced as conversation output but had not been written to disk. This
+document preserves that output so the lineage reads:
+
+```
+Raw Verdict → Calibration → EVOLUTION Registration
+```
+
+rather than:
+
+```
+Raw Verdict → (conversation) → EVOLUTION Registration
+```
+
+**Register assignments determined:**
+- Primary (arch absence): **confirmed finding (renderer-specific)**
+- Secondary (routing): **observation-with-replication, cumulative (probable behavioral class)**
+- Routing/arch decoupling: **observation-level (renderer-specific)**
+
+**Successor action (§9 pre-registered):** Prompt vocabulary isolation test (arch context).
+
+---
+
 ## 2026-05-29 (round 8)
 
 **[add]** `benchmarks/NIB-001_ARCHIVE_CONFIRMATION.md` — archive gate resolved.
