@@ -9,6 +9,48 @@ Research findings are recorded in `EVOLUTION.md`. This log records what changed 
 
 ---
 
+## 2026-05-29 (round 12)
+
+**[add]** `benchmarks/PROMPT_VOCABULARY_ISOLATION_ARCH_BENCHMARK.md` — NIB-002 design document (draft).
+
+**Benchmark ID:** PVI-ARCH-001
+**Status:** draft (pending steward approval before execution)
+
+**Pre-registered successor to NIB-001** per `EVOLUTION.md` §Successor Action (2026-05-29)
+and `benchmarks/NIB-001_CALIBRATION_REPORT.md` §3.
+
+**Research question:** Within the record-browse semantic field, which vocabulary cluster —
+or interaction of clusters — is the primary activator of the round-arch saturation archetype?
+
+**Design:**
+- Prior constraint: NIB-001 confirmed finding (arch = semantically conditioned attractor;
+  full neutral field suppresses activation across 96 frames) inherited as fixed constraint.
+- 4 candidate semantic clusters: (1) vinyl/music vocabulary, (2) bohemian spatial
+  aesthetics, (3) vintage architecture/old-apartment language, (4) interaction condition.
+- Null condition (C0): neutral vocabulary on record-browse source — 2 new runs required
+  to confirm vocabulary is required for arch activation even when source image carries
+  visual semantic elements. Distinct from NIB-001 null (different source + template).
+- Positive control (C4): archival record-browse candid baseline (~3/6 historical arch rate).
+- Total new runs: 8 (C0–C3, 2 runs each). 64 new frames.
+- All 8 frames scored per run (not frame 8 only); arch migration history motivates
+  full-sequence scoring.
+
+**Pre-registered decision rules:**
+- Source-primacy outcome (C0 2/2 arch): halt, declare confounded, redesign.
+- Single-cluster sufficient: register at observation-with-replication (renderer-specific);
+  replicate and design suppression test.
+- Multiple clusters sufficient: register each at observation-level; design minimum-vocabulary test.
+- Interaction required (all isolation conditions negative): design pairwise combination test.
+- Full suppression: run 2 fresh C4 runs to verify positive control availability.
+
+**Contamination controls:**
+- Explicit arch vocabulary forbidden in all condition templates.
+- Per-condition cluster exclusion word lists defined in §9 and §12 Appendix.
+- Runtime freeze required between all runs.
+- Reviewer isolation required before EVOLUTION.md consultation.
+
+---
+
 ## 2026-05-29 (round 11)
 
 **[add]** `relay/` directory — relay packet fixture set for `relay_packet_validator.sh`.
