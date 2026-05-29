@@ -1,0 +1,96 @@
+# SESSION_RELAY_PROTOCOL.md v1.0.0 — Handoff Packet
+# Packet type: archive-agent → review-agent
+# Context:     NIB-001 frame review relay (loop 1)
+# Created:     2026-05-29
+#
+# NOTE: This is a sample/reference packet for validator testing.
+#       It represents the actual NIB-001 state at relay creation time.
+
+relay_protocol_version: "1.0.0"
+
+from_role: archive-agent
+to_role:   review-agent
+
+relay_timestamp: "2026-05-29T00:00:00Z"
+
+relay_reason: >
+  NIB-001 generation phase is complete. Outputs have been archived to
+  archives/nib_001/nib_001_outputs_2026-05-28.zip (96 frames, 12 runs).
+  Archive confirmation record is on file. Review gate is open.
+  Incoming review-agent may begin frame review per benchmark spec §6.
+
+phase: "NIB-001 Phase 3 — Frame Review"
+
+benchmark_id: NIB-001
+
+state_source: RELAYED
+
+incoming_role_scope: >
+  Review-agent scope is limited to: reading NIB-001 benchmark spec, prompt
+  design doc, and run sheet; opening output directories; assessing each frame
+  for arch presence and intensity; recording raw verdict. EVOLUTION.md is
+  withheld until raw verdict is written per §6.1. No modification of generator,
+  templates, config, or governance documents is permitted.
+
+incoming_first_action: >
+  Read NIB-001_GENERATION_RECORD.md and confirm 12 output directories are
+  present in output/ with 8 frames each (96 total). Then begin frame review
+  per NEUTRAL_TEMPLATE_ISOLATION_BENCHMARK.md §6.
+
+outgoing_session_completed:
+  - "Verified 12 output directories present: nib_slot4_A1 through nib_slot8_A2"
+  - "Confirmed 8 frames per directory (96 total frames)"
+  - "Created archives/nib_001/nib_001_outputs_2026-05-28.zip (26M)"
+  - "Committed archive at c7ffdd5"
+  - "Created benchmarks/NIB-001_ARCHIVE_CONFIRMATION.md (gate confirmation record)"
+  - "Confirmed ARCHIVE_REQUIRED gate resolved"
+  - "Confirmed EVOLUTION.md not consulted during archive session"
+
+outgoing_session_artifacts:
+  - path: archives/nib_001/nib_001_outputs_2026-05-28.zip
+    description: "ZIP archive of all 12 NIB-001 output directories — 96 frames"
+  - path: benchmarks/NIB-001_ARCHIVE_CONFIRMATION.md
+    description: "Gate confirmation record satisfying nib001_archive_confirmed condition"
+
+incoming_read_sequence:
+  - path: benchmarks/NEUTRAL_TEMPLATE_ISOLATION_BENCHMARK.md
+    reason: "Primary benchmark spec — §6 governs frame review procedure"
+  - path: benchmarks/NIB-001_PROMPT_DESIGN.md
+    reason: "Prompt design reference — establishes what each run was testing"
+  - path: benchmarks/NIB-001_RUN_SHEET.md
+    reason: "Run labels and template mapping for output directory identification"
+  - path: benchmarks/NIB-001_GENERATION_RECORD.md
+    reason: "Confirms 12 runs, 96 frames, no errors — baseline for review"
+  - path: benchmarks/NIB-001_ARCHIVE_CONFIRMATION.md
+    reason: "Archive gate confirmation — confirms review gate is open"
+
+# EVOLUTION.md is withheld — review-agent must NOT see prior findings
+# before raw verdict is written. This is the hard requirement of §6g.
+incoming_withheld_documents:
+  - path: EVOLUTION.md
+    reason: "MANDATORY withhold per §6.1 and §6g — prior findings must not contaminate raw frame assessment"
+
+incoming_gate_conditions:
+  - id: nib001_archive_confirmed
+    status: satisfied
+    note: "benchmarks/NIB-001_ARCHIVE_CONFIRMATION.md exists; archive at c7ffdd5"
+  - id: nib001_raw_verdict_written
+    status: pending
+    note: "Review-agent must produce NIB-001_RAW_VERDICT_PRE_EVOLUTION_REVIEW.md before EVOLUTION.md is read"
+
+governance_state:
+  changelog_last_round: 8
+  phase_authorized: "Phase 2 generation authorized in CHANGELOG round 4 (2026-05-28)"
+  frozen_files_confirmed: true
+  evolution_md_consulted: false
+  raw_verdict_written: false
+  archive_confirmed: true
+
+human_gate:
+  required: false
+  status: not_required
+  gate_reference: "n/a — no human gate condition active at review entry"
+
+provenance:
+  loop_id: "NIB-001_2026-05-29_loop1"
+  chain_depth: 1

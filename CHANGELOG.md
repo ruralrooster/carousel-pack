@@ -9,6 +9,36 @@ Research findings are recorded in `EVOLUTION.md`. This log records what changed 
 
 ---
 
+## 2026-05-29 (round 11)
+
+**[add]** `relay/` directory — relay packet fixture set for `relay_packet_validator.sh`.
+
+```
+relay/README.md
+relay/fixtures/valid_archive_to_review_2026-05-29_01.yaml
+relay/fixtures/invalid_example_2026-05-29_01.yaml
+```
+
+**Context:** These files were created alongside `relay_packet_validator.sh` as test
+inputs and were present as untracked files. Moved to `relay/fixtures/` and formalized
+as a deliberate fixture set rather than scratch files.
+
+**Fixture coverage:**
+
+- `valid_archive_to_review_2026-05-29_01.yaml` — VALID (exit 0); archive→review handoff
+  representing actual NIB-001 state. Exercises all 10 validator check functions.
+- `invalid_example_2026-05-29_01.yaml` — INVALID (exit 1); 5 deliberate violations
+  across HANDOFF, CLASS5/AUTHORITY, V8/GOVERNANCE, HUMAN_GATE, and PROVENANCE classes.
+
+Both fixtures confirmed against validator before commit:
+`relay_packet_validator.sh v1.0.0` → VALID (0 violations) and INVALID (5 violations)
+as expected.
+
+**README:** `relay/README.md` documents structure, fixture inventory, violation table,
+and usage commands.
+
+---
+
 ## 2026-05-29 (round 10)
 
 **[update]** `EVOLUTION.md` — NIB-001 benchmark results registered (append-only).
