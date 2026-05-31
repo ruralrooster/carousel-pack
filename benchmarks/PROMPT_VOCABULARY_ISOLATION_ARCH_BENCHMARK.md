@@ -1,8 +1,9 @@
 # Prompt Vocabulary Isolation — Arch Context
 **Benchmark ID:** PVI-ARCH-001
-**Status:** draft
+**Status:** approved
 **Autonomous Creative / carousel-pack**
 **Created:** 2026-05-29
+**Approved:** 2026-05-29
 
 ---
 
@@ -396,7 +397,7 @@ null condition itself was not clean across both runs. The interaction hypothesis
 consistent with the data but the interpretive standing of the isolation conditions is
 weakened." Document the C0 arch-present run with full frame notes. If the C0 arch
 appeared at frame 8 specifically, note as consistent with source-image visual scaffolding
-at run-level variance (see Source-Primacy annotation below).
+at run-level variance (see Source-Primacy annotation above).
 
 **Meaning:** No single vocabulary cluster is sufficient to activate the arch attractor.
 Arch activation requires the co-presence of multiple vocabulary clusters — an interaction
@@ -555,20 +556,19 @@ calibration outcome.
 **PVI-ARCH-001 is not authorized for execution until this document carries steward
 approval.** The approval requirement is:
 
-- [ ] Steward has read this document in full
-- [ ] Research question is accepted as stated
-- [ ] Prior constraint (NIB-001) acknowledged as foundation
-- [ ] Candidate clusters and held constants accepted
-- [ ] Null condition design accepted
-- [ ] Decision rules (§8) accepted as pre-registered
-- [ ] Contamination controls (§9) accepted
-- [ ] Prompt audit artifact requirement (§10 Phase 2) accepted
-- [ ] C4 template compatibility check requirement accepted
-- [ ] Approval recorded in CHANGELOG.md
+- [x] Steward has read this document in full
+- [x] Research question is accepted as stated
+- [x] Prior constraint (NIB-001) acknowledged as foundation
+- [x] Candidate clusters and held constants accepted
+- [x] Null condition design accepted
+- [x] Decision rules (§8) accepted as pre-registered
+- [x] Contamination controls (§9) accepted
+- [x] Prompt audit artifact requirement (§10 Phase 2) accepted
+- [x] C4 template compatibility check requirement accepted
+- [x] Approval recorded in CHANGELOG.md (round 14, 2026-05-29)
 
-Until all boxes above are checked and recorded, this document status remains `draft`.
-On steward approval, status updates to `approved`. On completion of Phase 5
-registration, status updates to `completed`.
+Status: `approved` (2026-05-29). Phase 2 template creation authorized.
+On completion of Phase 5 registration, status updates to `completed`.
 
 ---
 
@@ -677,7 +677,7 @@ weight and is excluded from C0, C1, C2.
 
 ---
 
-*Document status: draft. Execution not authorized until steward approval — see §10.*
+*Document status: approved 2026-05-29. Phase 2 template creation authorized. See §10 for Phase 2 gate requirements.*
 *Benchmark ID: PVI-ARCH-001.*
 *Pre-registered successor to NIB-001 per EVOLUTION.md §Successor Action (2026-05-29) and NIB-001_CALIBRATION_REPORT.md §3.*
 *Created: 2026-05-29. Governed by carousel-pack project governance.*

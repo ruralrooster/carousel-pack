@@ -9,6 +9,31 @@ Research findings are recorded in `EVOLUTION.md`. This log records what changed 
 
 ---
 
+## 2026-05-29 (round 14)
+
+**[approval]** `benchmarks/PROMPT_VOCABULARY_ISOLATION_ARCH_BENCHMARK.md` — PVI-ARCH-001
+approved. Status: `draft` → `approved`. Phase 2 template creation authorized.
+
+**Review cycle:** draft (round 12) → review feedback → revised (round 13) → final review
+→ approved (round 14).
+
+**Final approval finding:** All 4 required edits and 3 advisory items confirmed resolved.
+One non-blocking correction applied in this commit: "(see Source-Primacy annotation below)"
+corrected to "above." No blocking issues found in the revised document.
+
+**Approval gate checklist:** All 10 items checked.
+
+**Authorized next action:** Phase 2 — create four template files:
+- `templates/variations_pvi_arch_null.yaml`
+- `templates/variations_pvi_arch_c1_vinyl.yaml`
+- `templates/variations_pvi_arch_c2_bohemian.yaml`
+- `templates/variations_pvi_arch_c3_vintage_arch.yaml`
+
+Each requires contamination audit per `PVI-ARCH-001_PROMPT_AUDIT.md` and structural
+compatibility check against `variations_env_candid_8.yaml` before execution authorization.
+
+---
+
 ## 2026-05-30 (round 13)
 
 **[update]** `benchmarks/PROMPT_VOCABULARY_ISOLATION_ARCH_BENCHMARK.md` — revised per
