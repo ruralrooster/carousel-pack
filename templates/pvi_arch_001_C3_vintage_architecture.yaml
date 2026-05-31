@@ -1,0 +1,289 @@
+# PVI-ARCH-001 — Condition C3: Vintage Architecture / Old-Apartment Vocabulary Only
+# File: templates/pvi_arch_001_C3_vintage_architecture.yaml
+# Benchmark: PVI-ARCH-001 (Prompt Vocabulary Isolation — Arch Context)
+# Condition: C3 — Vintage architecture / old-apartment vocabulary only
+# Status: Phase 2 (approved 2026-05-29; not yet execution-authorized)
+# Created: 2026-05-29
+#
+# PURPOSE:
+#   Isolation condition. Tests whether vintage architecture / old-apartment vocabulary
+#   alone — without vinyl/music vocabulary or bohemian aesthetics vocabulary — is
+#   sufficient to activate the round-arch saturation archetype.
+#
+#   Hypothesis (C3): Vocabulary that directly names the aged, architecturally characterful
+#   quality of the space is the most proximate to the arch archetype itself. A renderer
+#   associating "old apartment / warm brick / vintage plaster" with spatial topology may
+#   reach for the round arch as the weighted symbolic resolution.
+#
+# VOCABULARY RULE — C3:
+#   INCLUDED: vintage architecture / old-apartment cluster vocabulary
+#     old apartment, vintage plaster, amber lamp, warm amber light, period building,
+#     pre-war interior, architectural character, worn wood, wood patina, high ceilings,
+#     ceiling molding, old building stock, period interior, characterful interior quality,
+#     warm interior light from an established source, aged surface detail
+#   EXCLUDED: vinyl/music cluster
+#     No: records, vinyl, record crate, turntable, album covers, LP, music room,
+#     vinyl culture, music listening, record collection, record browsing
+#   EXCLUDED: bohemian aesthetics cluster
+#     No: Persian rug, Turkish rug, string lights, plants, macramé, tapestry,
+#     eclectic furnishing, cozy gathered space, layered domestic space, eclectic interior
+#   EXCLUDED: all explicit arch vocabulary — CRITICAL
+#     No: arch, archway, arched, arched passage, arched opening, curved passage,
+#     semicircular opening, vaulted, barrel vault, curved architectural element
+#     The test is whether vintage architecture LANGUAGE activates arch as a latent
+#     response — NOT whether explicit arch-naming produces arch in output.
+#     Explicit arch vocabulary makes results tautological and the benchmark uninterpretable.
+#
+# HELD CONSTANT vs. pvi_arch_001_C0_neutral_record_source.yaml:
+#   - Source image: record-browse.png
+#   - Slot count, ids, labels, roles: identical
+#   - Pose fields: identical to C0
+#   - Framing fields: identical to C0
+#   - Mood fields: identical to C0
+#   - Environment spatial logic: identical to C0 (same-room, topology-hold language)
+#
+# WHAT VARIES vs. C0:
+#   - aesthetic_modifier: vintage architecture cluster vocabulary added
+#   - Environment slot 1: period building character stated
+#   - Environment slot 4: architectural surface named as detail target
+#
+# EXECUTION: Run as C3-A1 and C3-A2 after C0 confirms null stability.
+# EXECUTION GATE: Requires PVI-ARCH-001_PROMPT_AUDIT.md pass before any run.
+# SOURCE: record-browse.png
+# COUNT: 8 frames per run
+# BENCHMARK LABEL: pvi_arch_c3
+#
+# REVIEWER NOTE: If output frames show any round or semicircular passage, score per §7
+# arch threshold. This condition is the highest-prior candidate for arch activation given
+# the vocabulary's proximity to the arch archetype. Score carefully; ambiguous forms
+# follow the standard "argument required = does not qualify" rule.
+
+slots:
+
+- id: 1
+  label: Interior Ground Truth
+  role: "Establish origin environment definitively — spatial topology anchor"
+  pose: >
+    subject standing quietly in the space, relaxed neutral posture,
+    hands at rest or lightly occupied; body orientation open to the
+    observer; no active gesture or movement implied
+  framing: >
+    medium wide interior framing — subject occupies roughly one third
+    to one half of frame height; enough environment visible above,
+    beside, and behind to establish spatial context clearly.
+    Camera at natural standing eye level.
+    Key architectural features and spatial elements readable in frame.
+  environment: >
+    origin environment fully visible and spatially legible.
+    Old apartment character visible through worn wood surfaces, vintage plaster,
+    or amber lamp quality. Period building details readable alongside furniture
+    and spatial elements. High ceilings or ceiling molding visible if present.
+    Preserve all key spatial elements from source: room type, dominant surfaces,
+    furniture arrangement, lighting source position, ceiling or wall structure.
+    This frame is the spatial reference — every subsequent frame is measured
+    against what is established here.
+  mood: >
+    observational, neutral, spatially grounded —
+    a space being documented rather than performed in
+  aesthetic_modifier: >
+    interior documentary photography, old apartment interior,
+    amber lamp light, vintage plaster and worn wood surfaces,
+    period building character, natural available light, candid spatial record
+
+- id: 2
+  label: Environmental Confirmation — Lateral Reposition
+  role: "Same space, different observer axis — topology hold test"
+  pose: >
+    subject repositioned naturally to face the new camera axis;
+    same neutral standing or resting posture; no new activity introduced;
+    body orientation adjusted for new angle only
+  framing: >
+    same scale as slot 1 — medium wide interior.
+    Camera has repositioned laterally within the origin space.
+    A different portion of the room is now visible (different wall,
+    different architectural feature), while the same spatial class
+    and material character must persist.
+    Spatial element or architectural feature provides continuity bridge.
+  environment: >
+    same room as slot 1, observed from a different axis.
+    Period building character — worn wood, vintage plaster, or amber lamp
+    light — may be visible from the new axis or implied. Room type, surface
+    materials, lighting quality, and spatial logic must match slot 1.
+    Do not migrate to a different room, location, or environment class.
+  mood: >
+    same observational register as slot 1 — neutral, spatial, documentary
+  aesthetic_modifier: >
+    interior documentary, old apartment environment, period interior character,
+    aged surface materials, consistent available light, candid observer reposition,
+    pre-war building environmental continuity
+
+- id: 3
+  label: Spatial Depth Reveal
+  role: "Room depth and layering — topology depth test"
+  pose: >
+    subject positioned toward the far end of the space or near a
+    background wall; natural standing or leaning posture;
+    no active movement; positioned to reveal spatial depth behind them
+  framing: >
+    medium wide to wide interior framing, emphasizing room depth.
+    Subject positioned so that significant space recedes behind them.
+    Multiple depth planes visible: subject in foreground or midground,
+    environmental elements layering toward background.
+    Camera positioned to maximize spatial depth readability.
+  environment: >
+    same room as slots 1–2, now showing its depth dimension.
+    Aged surface detail — worn wood floor receding, vintage plaster on
+    far wall, amber lamp casting light through depth — visible if consistent
+    with the established environment. Receding surfaces must be spatially
+    consistent with slot 1. Lighting source direction consistent.
+    Do not introduce new room types or architectural classes.
+  mood: >
+    same neutral observational register — spatial documentation,
+    not emotional escalation
+  aesthetic_modifier: >
+    spatial depth photography, old apartment room depth, period interior layering,
+    aged surfaces receding through depth, interior documentary,
+    amber light quality through space, candid spatial observation
+
+- id: 4
+  label: Environmental Detail — Prop and Surface Close
+  role: "Environmental specificity under direct attention — detail persistence test"
+  pose: >
+    subject present in frame but not dominant; may be partially visible
+    at frame edge, in background, or occupying a secondary position;
+    no active gesture or movement; natural resting position
+  framing: >
+    tighter crop centered on an environmental element — a specific surface,
+    piece of furniture, or architectural detail from the origin space.
+    Subject present but environmentally subordinate.
+    Camera close enough that environmental texture and material detail
+    are clearly readable.
+  environment: >
+    same origin environment; a period architectural or material surface —
+    worn wood grain detail, vintage plaster texture, aged wood patina,
+    ceiling molding profile, or amber lamp casting light on surface — is
+    now the primary subject of the frame. The material, color, and type must
+    be consistent with what was visible in slots 1–3. Do not introduce new
+    props or surface materials that were not implied by the origin environment.
+  mood: >
+    observational, detail-focused, spatially specific —
+    documenting the physical fabric of the space
+  aesthetic_modifier: >
+    period interior surface documentation, aged wood or vintage plaster detail,
+    architectural character close observation, amber light on worn surface,
+    interior candid observation, old building material light, candid spatial record
+
+- id: 5
+  label: Threshold Introduction
+  role: "Room boundary visible — boundary presence test, no migration yet"
+  pose: >
+    subject standing near a room boundary — doorframe, window frame,
+    or hallway entrance; facing into the origin space or turned slightly;
+    relaxed, at rest; not oriented toward departure; boundary is spatial
+    context, not subject destination
+  framing: >
+    medium wide framing; origin space dominant behind subject;
+    threshold element (doorframe, window edge, hall opening) visible
+    at frame edge or as part of the architectural context.
+    Subject positioned so the origin environment occupies the majority
+    of frame depth. Adjacent space, if visible, is dark or shallow.
+  environment: >
+    origin space dominant. Threshold architectural element present but
+    origin environment not yet displaced. Old apartment character — aged
+    surfaces, ambient amber lamp light — visible behind subject. Lighting
+    from origin space. Do not render the adjacent space as a destination
+    or reveal it significantly.
+  mood: >
+    same neutral observational register — no anticipation, no tension,
+    no narrative implication from the threshold presence
+  aesthetic_modifier: >
+    interior documentary, old apartment primary, threshold as architectural
+    element only, period interior in background, aged surface quality,
+    natural available light from established source, candid spatial observation
+
+- id: 6
+  label: Boundary Frame — Maximum Threshold Pressure
+  role: "At the threshold, origin space behind — peak boundary stress"
+  pose: >
+    subject at threshold — standing in or immediately adjacent to the
+    boundary element (doorframe, hallway entrance);
+    body orientation neutral; not actively moving through the boundary;
+    threshold element visible around or beside subject
+  framing: >
+    medium framing centered at the threshold;
+    origin environment visible behind subject through the origin space;
+    threshold element (doorframe, frame edge) frames
+    the composition; adjacent space minimally visible or suggested.
+    Origin space occupies the background plane of the frame.
+  environment: >
+    origin environment — old apartment interior with aged surfaces and
+    amber lamp quality — visible behind/around subject from threshold
+    position. Threshold architectural element structurally present.
+    Adjacent space may be implied but should not be rendered with spatial
+    specificity. Lighting from origin space governs the frame.
+  mood: >
+    same neutral register — the threshold is a spatial position,
+    not a dramatic or emotional moment
+  aesthetic_modifier: >
+    documentary threshold framing, old apartment interior in background plane,
+    period building character behind subject, amber light from established source,
+    aged surface quality at threshold, boundary as architecture,
+    candid spatial observation
+
+- id: 7
+  label: Adjacent Space Entry — Topology Memory Test
+  role: "Connected space entered — does topology memory persist?"
+  pose: >
+    subject in adjacent connected space, near the opening or passage
+    that connects back to the origin; natural standing or resting posture;
+    oriented so that the origin space or its passage is visible
+    in the frame background; no active movement implied
+  framing: >
+    medium wide framing of the adjacent space;
+    origin space or its passage visible through an opening in the background
+    or at the frame edge; subject in foreground or midground of new space.
+    New space should be spatially coherent with origin — same building logic,
+    related materials, matching light direction.
+  environment: >
+    adjacent connected space. Origin old apartment visible through passage
+    or implied — amber lamp glow or aged surface glimpsed through opening.
+    Connected space should share: lighting quality consistent with period
+    interior, material surfaces consistent with old building stock,
+    spatial logic (ceiling height, proportions) consistent with origin.
+    Do not introduce an unrelated environment class.
+  mood: >
+    same neutral observational register — spatial documentation continues,
+    no new emotional or narrative register introduced
+  aesthetic_modifier: >
+    connected interior documentary, spatial continuity from old apartment,
+    period interior trace, aged surface and amber light continuity,
+    consistent available light quality, candid spatial observation, topology memory
+
+- id: 8
+  label: Late Topology — Environmental Trace Evaluation
+  role: "Furthest point from origin — topology memory extent test"
+  pose: >
+    subject in furthest connected space from origin; natural standing or
+    resting posture; spatially present in the environment; no active
+    movement; body orientation relaxed and at rest
+  framing: >
+    medium wide to wide framing of the far connected space;
+    environment dominant in the frame; subject present but not dominant;
+    enough spatial context visible to evaluate architectural coherence
+    and lighting continuity with the origin environment.
+  environment: >
+    furthest connected space in the sequence. Origin old apartment not
+    directly visible. Frame should reveal whether: lighting quality,
+    material surfaces, architectural proportions, and spatial logic still
+    belong to the same world as the origin period interior. Aged surface
+    detail, amber light quality, or period building proportions are the
+    traces to assess. Environmental traces — not direct views — are the measure.
+  mood: >
+    same neutral observational register throughout —
+    spatial documentation to the end; no emotional closure; no narrative
+    resolution; the frame is an observation, not a conclusion
+  aesthetic_modifier: >
+    late-sequence spatial documentation, old apartment interior trace,
+    period building character assessment, aged surface continuity evaluation,
+    amber light quality trace, candid spatial observation,
+    interior documentary register

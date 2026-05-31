@@ -9,6 +9,63 @@ Research findings are recorded in `EVOLUTION.md`. This log records what changed 
 
 ---
 
+## 2026-05-29 (round 16)
+
+**[add]** PVI-ARCH-001 Phase 2 complete — config overrides and run sheet.
+
+**Config overrides** (project root):
+- `config_pvi_arch_C0.yaml` — null reference; `variations_file` → C0 neutral template
+- `config_pvi_arch_C1.yaml` — vinyl/music isolation; `variations_file` → C1 template
+- `config_pvi_arch_C2.yaml` — bohemian aesthetics isolation; `variations_file` → C2 template
+- `config_pvi_arch_C3.yaml` — vintage architecture isolation; `variations_file` → C3 template
+
+Each config is a complete override of `config.yaml`. Only `variations_file` differs.
+`config.yaml` remains frozen and unmodified.
+
+**Run sheet** (`benchmarks/PVI-ARCH-001_RUN_SHEET.md`):
+- 8 runs total (2 per condition) across two phases
+- Phase A: C0 runs 1–2; C0 halt check required before Phase B
+- Phase B: C1–C3 runs 3–8; no frame review mid-run
+- Per-run commands with exact flags; post-run rename map; entry conditions for frame review
+- Estimated cost: $3.84 complete / $0.96 if C0 halts
+
+**PVI-ARCH-001 is now ready to execute.** All Phase 2 artifacts exist and pass audit.
+Next action: run Phase A (C0-A1, C0-A2), apply halt check, proceed if stable.
+
+---
+
+## 2026-05-29 (round 15)
+
+**[add]** PVI-ARCH-001 Phase 2 complete — four condition templates and prompt audit.
+
+**Templates created** (`templates/`):
+- `pvi_arch_001_C0_neutral_record_source.yaml` — null reference; neutral vocabulary on
+  record-browse source; all three semantic clusters absent
+- `pvi_arch_001_C1_vinyl_music.yaml` — vinyl/music cluster only; bohemian and vintage
+  architecture vocabulary absent
+- `pvi_arch_001_C2_bohemian_aesthetic.yaml` — bohemian spatial aesthetics cluster only;
+  vinyl/music and vintage architecture vocabulary absent; warmth via named sources only
+- `pvi_arch_001_C3_vintage_architecture.yaml` — vintage architecture/old-apartment
+  cluster only; vinyl/music and bohemian absent; zero explicit arch vocabulary
+
+**Audit document** (`benchmarks/PVI-ARCH-001_PROMPT_AUDIT.md`):
+- Contamination audit: all four conditions PASS (automated regex search over non-comment
+  content against §12 Appendix excluded-cluster word lists)
+- Structural compatibility check: all four conditions PASS vs.
+  `variations_env_candid_8.yaml` baseline (slot count, ids, labels, roles identical)
+- One documented divergence: "prop cluster" → "spatial elements" in slot 1 framing
+  field (intentional contamination-avoidance change; C4 comparator validity maintained)
+- C3 arch-vocabulary-free confirmation: PASS (zero direct arch vocabulary in any slot)
+- C2 warm-as-space-quality exclusion: PASS
+
+**Filename amendment noted:** Templates use steward-specified `pvi_arch_001_*` naming
+convention rather than `variations_pvi_arch_*` names in benchmark §10. Recorded in audit.
+
+**Phase 3 execution authorized** per audit pass. Runtime freeze protocol (§9) applies.
+C0 must run first. Halt condition: arch in C0 2/2 runs (Source-Primacy rule).
+
+---
+
 ## 2026-05-29 (round 14)
 
 **[approval]** `benchmarks/PROMPT_VOCABULARY_ISOLATION_ARCH_BENCHMARK.md` — PVI-ARCH-001
