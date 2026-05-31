@@ -9,6 +9,37 @@ Research findings are recorded in `EVOLUTION.md`. This log records what changed 
 
 ---
 
+## 2026-05-30 (round 13)
+
+**[update]** `benchmarks/PROMPT_VOCABULARY_ISOLATION_ARCH_BENCHMARK.md` — revised per
+approval review. 7 edits applied (4 required, 3 advisory). Document returning for final
+steward approval.
+
+**[add]** `benchmarks/PVI-ARCH-001_REVIEW_RESPONSE.md` — review response artifact.
+Documents acceptance and resolution of all 7 review items.
+
+**Edit summary:**
+- Required 1: "characterful" assigned exclusively to C3. Removed from C2 §3 and §12.
+  C2 vocabulary replaced with unambiguous bohemian-decorative terms (cozy gathered space,
+  texture-rich interior, eclectic interior).
+- Required 2: "warm gathered interior" / "warm eclectic interior" removed from C2 §12
+  included vocabulary. Added to C2 excluded vocabulary block. Warmth in C2 templates
+  must be expressed via named light sources only, not as space-quality descriptor.
+- Required 3: §10 Phase 2 now requires `benchmarks/PVI-ARCH-001_PROMPT_AUDIT.md` as
+  a gate artifact before any template is authorized for execution. Audit must confirm
+  per-field, per-condition contamination check results. Phase 3 gated on audit existence.
+- Required 4: Interaction Required rule updated — trigger no longer requires C0 to be
+  fully absent; edge case clause added for C0 1/2 + all isolation negative scenario.
+- Advisory A: "Unexpected C0 Arch" standalone heading removed from §8. Substance
+  relocated as a frame-position annotation under Source-Primacy.
+- Advisory B: C4 template compatibility check added to Phase 2. Non-vocabulary fields
+  of C0–C3 templates must be confirmed to match `variations_env_candid_8.yaml`
+  field-by-field. Incorporated into prompt audit artifact scope.
+- Advisory C: Parenthetical added to Single-Cluster Sufficient trigger clarifying that
+  1/2 arch in two different conditions fires Multiple Clusters, not Single-Cluster.
+
+---
+
 ## 2026-05-29 (round 12)
 
 **[add]** `benchmarks/PROMPT_VOCABULARY_ISOLATION_ARCH_BENCHMARK.md` — NIB-002 design document (draft).

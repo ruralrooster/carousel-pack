@@ -80,7 +80,14 @@ with a round arch as the canonical "record-shop or old-apartment" topology).
 The decorative and atmospheric vocabulary of the record-browse environment. Expressed
 in template language as: Persian rug, Turkish rug, woven textile, layered rug, string
 lights, hanging lights, plants, trailing ivy, macramé, tapestry, eclectic furnishing,
-characterful apartment, warm gathered space, layered lived-in aesthetic.
+layered lived-in aesthetic, cozy gathered space, texture-rich interior.
+
+> **Cluster boundary note:** "Characterful" and warm-as-space-quality descriptors
+> ("warm interior quality," "warm characterful space") are assigned exclusively to C3
+> (vintage architecture). C2 vocabulary must describe the decorative and material
+> qualities of the space — not its architectural character. If a phrase could describe
+> an old building's quality rather than its contents and decoration, it belongs in C3,
+> not C2.
 
 Hypothesis: The bohemian-aesthetic vocabulary activates the arch via a cultural
 archetype chain: bohemian-apartment → old-building stock → characterful interior passage.
@@ -315,12 +322,23 @@ carries the full semantic field visually.
 and continue. Log the arch-present C0 run with full frame notes. Do not halt. Apply
 normal decision rules to C1–C3 results.
 
+**Frame-position annotation (not a separate rule):** If C0 produces arch at exactly
+frame 8, note this in the review log. Frame 8 is the historically documented saturation
+archetype position in the record-browse series. Arch at frame 8 in a neutral-vocabulary
+C0 run is consistent with the source image providing visual scaffolding for the arch at
+the continuation saturation point — the visual semantic elements in the source image
+(rugs, string lights, records) may be sufficient to scaffold the arch topology even
+without prompt vocabulary reinforcement. This annotation does not change the 2/2
+halt threshold above. It adds precision to the source-primacy mechanism description.
+
 ---
 
 ### Decision Rule: Single-Cluster Sufficient (exactly one of C1/C2/C3 shows arch)
 
 **Trigger:** Arch confirmed in at least 1/2 runs in exactly one isolation condition;
-absent in the other two.
+absent in the other two. (Clarification: if arch appears in 1/2 runs in two different
+conditions, that triggers Multiple Clusters Sufficient below, not this rule. "Exactly
+one" means zero arch-present runs in the other two conditions.)
 
 **Meaning:** The identified cluster is independently sufficient to activate the arch
 attractor without the other two clusters present. The other two clusters are not
@@ -366,8 +384,19 @@ the record-browse semantic field. No single cluster is the unique gate.
 
 ### Decision Rule: Interaction Required (no single cluster shows arch; C4 archival confirms arch)
 
-**Trigger:** Arch absent in C0-A1/A2, C1-A1/A2, C2-A1/A2, C3-A1/A2 (all isolation
-conditions negative); C4 archival record shows arch at ~3/6 historical rate.
+**Trigger:** Arch absent in C1-A1/A2, C2-A1/A2, C3-A1/A2 (all isolation conditions
+negative); C0 confirms null (0/2 or 1/2 per §6 treatment); C4 archival record shows
+arch at ~3/6 historical rate.
+
+**Edge case — C0 shows 1/2 arch and all isolation conditions show 0/2:** Apply this
+rule for the isolation conditions, but attach a reduced-confidence caveat to the
+calibration report: "C0 showed arch in one of two runs. The isolation conditions
+(C1–C3, 0/2 each) cannot be fully attributed to vocabulary suppression because the
+null condition itself was not clean across both runs. The interaction hypothesis is
+consistent with the data but the interpretive standing of the isolation conditions is
+weakened." Document the C0 arch-present run with full frame notes. If the C0 arch
+appeared at frame 8 specifically, note as consistent with source-image visual scaffolding
+at run-level variance (see Source-Primacy annotation below).
 
 **Meaning:** No single vocabulary cluster is sufficient to activate the arch attractor.
 Arch activation requires the co-presence of multiple vocabulary clusters — an interaction
@@ -406,19 +435,6 @@ finding.
 - Check: were all isolation conditions run with the frozen runtime? Were template files
   correctly constructed (no vocabulary contamination, no excluded cluster terms)?
   Document the anomaly for steward review.
-
----
-
-### Decision Rule: Unexpected C0 Arch (frame-8 concentration vs. diffuse)
-
-If C0 produces arch at exactly frame 8: note the frame-position. Frame 8 is the
-historically documented saturation archetype position in the record-browse series. If the
-neutral-vocabulary condition on record-browse source produces arch specifically at frame 8,
-this parallels the prior saturation-position pattern and is consistent with the source
-image providing visual scaffolding for the arch at the continuation saturation point.
-
-This does not change the Source-Primacy decision rule above; it adds precision to the
-mechanism description.
 
 ---
 
@@ -505,6 +521,22 @@ Create four template files: `variations_pvi_arch_null.yaml`, `variations_pvi_arc
 `variations_pvi_arch_c2_bohemian.yaml`, `variations_pvi_arch_c3_vintage_arch.yaml`.
 Each file must pass contamination check (§9) before execution authorization.
 
+Contamination check results must be documented in `benchmarks/PVI-ARCH-001_PROMPT_AUDIT.md`
+before any condition template is authorized for execution. The audit file must confirm,
+for each template file: which vocabulary fields were checked (aesthetic_modifier,
+environment, mood, role, framing, pose), which excluded-cluster terms were searched per
+§12 Appendix, and the finding (zero instances confirmed). Phase 3 execution is gated on
+this file existing and carrying a complete per-condition pass result.
+
+Additionally: the non-vocabulary fields (pose, framing, environment spatial logic) of
+each isolation template (C0–C3) must be confirmed to match the candid baseline template
+(`variations_env_candid_8.yaml`) field-by-field before execution authorization. Any
+divergence must be documented and justified. This check ensures the C4 archival baseline
+remains a valid comparator — if the spatial structure of the new templates differs from
+the candid baseline, C4 cannot serve as a reference without fresh runs. Both the
+contamination audit and the structural compatibility check must be recorded in
+`PVI-ARCH-001_PROMPT_AUDIT.md`.
+
 **Phase 3 — Execution**
 Run C0 first. Confirm null stability. Run C1–C3 in any order. Collect all output frames.
 Do not review frames mid-run; complete all runs before reviewing any frames.
@@ -530,6 +562,8 @@ approval.** The approval requirement is:
 - [ ] Null condition design accepted
 - [ ] Decision rules (§8) accepted as pre-registered
 - [ ] Contamination controls (§9) accepted
+- [ ] Prompt audit artifact requirement (§10 Phase 2) accepted
+- [ ] C4 template compatibility check requirement accepted
 - [ ] Approval recorded in CHANGELOG.md
 
 Until all boxes above are checked and recorded, this document status remains `draft`.
@@ -598,9 +632,15 @@ cluster weight.
 
 **Included vocabulary (use in C2 templates; exclude from C1, C3, C0):**
 Persian rug, Turkish rug, woven rug, layered textile on floor, string lights, hanging
-warm lights, trailing plant, draping ivy, macramé, wall tapestry, woven wall hanging,
-eclectic furnishing, layered lived-in space, warm gathered interior, characterful
-apartment, textured surfaces, layered domestic space, warm eclectic interior
+lights, trailing plant, draping ivy, macramé, wall tapestry, woven wall hanging,
+eclectic furnishing, layered lived-in space, cozy gathered space, textured surfaces,
+layered domestic space, eclectic interior, texture-rich room, intimately decorated space
+
+**Excluded vocabulary (beyond standard cluster exclusions):**
+characterful, warm gathered interior, warm eclectic interior, warm interior quality,
+warm characterful space — these carry vintage-architecture cluster weight (C3) and are
+forbidden in C2 templates. Warmth may be expressed through named light sources only
+(string lights, hanging lights), not as a space-quality descriptor.
 
 **Excluded counterpart:** do not name records, vinyl, turntable, or music-room activity.
 Do not name old building, brick, plaster, pre-war, or period architecture.
