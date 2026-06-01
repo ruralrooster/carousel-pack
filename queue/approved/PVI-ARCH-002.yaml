@@ -1,0 +1,27 @@
+# Queue Item — queue_create.sh v0.1.0
+# Item ID: PVI-ARCH-002
+# Created: 2026-06-01
+
+id: PVI-ARCH-002
+title: "Prompt Vocabulary Isolation Arch Benchmark 002 — Neutral Source"
+status: approved
+created: 2026-06-01
+project: carousel-pack
+type: benchmark
+priority: normal
+owner_role: null
+description: >
+  Successor to PVI-ARCH-001 (halted: source-primacy, 2026-05-31). Same three-cluster
+  isolation design — vinyl/music (C1), bohemian aesthetics (C2), vintage architecture (C3).
+  Requires a semantically neutral source image with no visible records, rug, string lights,
+  or plants. Source must be verified by C0 null run (0/2 arch) before Phase B executes.
+  All templates, decision rules, and contamination controls carry forward from PVI-ARCH-001.
+
+# Dependency tracking
+blocking: []
+blocked_by: [PVI-ARCH-001]
+
+# Lifecycle timestamps (set by queue tooling — do not edit manually)
+approved_at: 2026-06-01
+started_at: null
+completed_at: null

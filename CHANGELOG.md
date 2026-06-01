@@ -9,6 +9,27 @@ Research findings are recorded in `EVOLUTION.md`. This log records what changed 
 
 ---
 
+## 2026-06-01 (round 19)
+
+**[add]** `queue/` — governance work queue initialized (v0.1 structure).
+**[add]** `queue/approved/PVI-ARCH-002.yaml` — first queue item, validated VALID.
+
+**Queue structure:** `pending/ approved/ active/ blocked/ completed/ archived/`
+Note: these are governance queue subdirectories coexisting with existing source image
+files in `queue/` root. Image files and YAML queue items do not conflict.
+
+**PVI-ARCH-002 item:**
+- Successor to PVI-ARCH-001 (halted: source-primacy)
+- Status: approved — ready for source image selection
+- Same three-cluster isolation design (C0 null + C1/C2/C3)
+- Blocked by: PVI-ARCH-001 (predecessor closed 2026-05-31)
+- Prerequisite: neutral source image verified by C0 null run before Phase B
+
+**Queue tooling deployed from Research Infrastructure:**
+- `queue_create.sh`, `queue_list.sh`, `queue_validate.sh` — via deploy.sh --runners
+
+---
+
 ## 2026-05-31 (round 18)
 
 **[add]** `archives/pvi_arch_001/pvi_arch_001_C0_outputs_2026-05-31.zip` — C0 halt outputs archived.
