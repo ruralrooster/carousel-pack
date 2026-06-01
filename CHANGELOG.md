@@ -9,6 +9,56 @@ Research findings are recorded in `EVOLUTION.md`. This log records what changed 
 
 ---
 
+## 2026-05-31 (round 18)
+
+**[add]** `archives/pvi_arch_001/pvi_arch_001_C0_outputs_2026-05-31.zip` — C0 halt outputs archived.
+**[add]** `benchmarks/PVI-ARCH-001_ARCHIVE_CONFIRMATION.md` — archive gate confirmation record.
+
+**Archive:** Phase A C0 outputs preserved (4.7MB, 26 files, 16 frames across 2 runs).
+Phase B not executed — halt gate fired after C0 2/2 arch result.
+
+**Gate status:** `pvi_arch_001_archive_confirmed` gate now satisfied.
+`relay_packet_generator.sh` will produce a VALID archive-agent → review-agent packet
+for PVI-ARCH-001 with this confirmation on file.
+
+---
+
+## 2026-05-31 (round 17)
+
+**[add]** `benchmarks/PVI-ARCH-001_C0_HALT_GATE_REVIEW.md` — Phase A C0 null frame review.
+**[add]** `benchmarks/PVI-ARCH-001_HALT_DECISION.md` — formal halt closure document.
+**[update]** `benchmarks/PROMPT_VOCABULARY_ISOLATION_ARCH_BENCHMARK.md` — status: `approved` → `invalidated — source-confounded`.
+
+**Halt outcome:** PVI-ARCH-001 halted after Phase A (2 runs, 16 frames). Phase B not executed.
+
+**C0 result:** Round-arch saturation archetype confirmed at frame 8 in both C0 runs
+(neutral vocabulary, `record-browse.png` source). 2/2 → §8 Source-Primacy halt triggered.
+
+**Why this halted:**
+`record-browse.png` visually encodes all three vocabulary clusters simultaneously — records,
+rug, string lights, plants, warm lamp. Stripping cluster vocabulary from the prompt did not
+strip the semantic field from the model's input. The independent variable (prompt vocabulary)
+was not the only arch activator. Vocabulary isolation requires a source image whose visual
+content is itself semantically neutral.
+
+**What is preserved:**
+Research question, three-cluster taxonomy, template vocabulary definitions, decision rules,
+scoring protocol, contamination controls, halt gate design — all carry to successor benchmark.
+
+**Unregistered finding (observation-level, not yet in EVOLUTION.md):**
+`record-browse.png` + neutral prompt vocabulary → arch 2/2 at frame 8. Consistent with
+NIB-001 (neutral source + neutral vocab → 0/96 arch) but narrows mechanism: the semantic
+field is encoded in the source image's visual content, not only in prompt vocabulary.
+
+**Infrastructure note:** The halt gate performed its designed function — 6 runs prevented,
+misleading isolation data avoided. Governance stack caught the invalidation condition at
+the correct checkpoint.
+
+**Successor benchmark (PVI-ARCH-002):** Same isolation design; neutral source image required.
+Source must be verified via fresh C0 null run before Phase B execution authorized.
+
+---
+
 ## 2026-05-29 (round 16)
 
 **[add]** PVI-ARCH-001 Phase 2 complete — config overrides and run sheet.

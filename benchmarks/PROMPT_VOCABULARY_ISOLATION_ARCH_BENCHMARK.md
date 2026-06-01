@@ -1,9 +1,10 @@
 # Prompt Vocabulary Isolation — Arch Context
 **Benchmark ID:** PVI-ARCH-001
-**Status:** approved
+**Status:** invalidated — source-confounded
 **Autonomous Creative / carousel-pack**
 **Created:** 2026-05-29
 **Approved:** 2026-05-29
+**Halted:** 2026-05-31 (Phase A only; Phase B not executed)
 
 ---
 
@@ -677,7 +678,7 @@ weight and is excluded from C0, C1, C2.
 
 ---
 
-*Document status: approved 2026-05-29. Phase 2 template creation authorized. See §10 for Phase 2 gate requirements.*
+*Document status: invalidated — source-confounded. Halted 2026-05-31 after Phase A C0 null run (2/2 arch at frame 8). Phase B not executed. See `PVI-ARCH-001_HALT_DECISION.md` for closure record and successor requirements.*
 *Benchmark ID: PVI-ARCH-001.*
 *Pre-registered successor to NIB-001 per EVOLUTION.md §Successor Action (2026-05-29) and NIB-001_CALIBRATION_REPORT.md §3.*
 *Created: 2026-05-29. Governed by carousel-pack project governance.*

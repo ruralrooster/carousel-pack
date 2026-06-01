@@ -1,0 +1,81 @@
+# SESSION_RELAY_PROTOCOL.md v1.0.0 — Handoff Packet
+# Packet type: archive-agent → review-agent
+# Benchmark:   PVI-ARCH-001
+# Generated:   2026-05-31T09:42:33Z
+# Generator:   relay_packet_generator.sh v1.0.0
+#
+# Fields marked TODO require human review before this packet is sent.
+
+relay_protocol_version: "1.0.0"
+
+from_role: archive-agent
+to_role:   review-agent
+
+relay_timestamp: "2026-05-31T09:42:33Z"
+
+relay_reason: >
+  PVI-ARCH-001 Phase A C0 runs complete. Two C0 runs generated (pvi_arch_C0_A1, pvi_arch_C0_A2, 16 total frames). No formal archive step was performed — outputs preserved in output/ directories. C0 halt gate review required before Phase B execution decision.
+
+phase: "PVI-ARCH-001 — relay from archive-agent to review-agent"
+
+benchmark_id: PVI-ARCH-001
+
+state_source: RELAYED
+
+incoming_role_scope: >
+  Review-agent scope: read benchmark spec and run records; open output
+  directories; assess each frame for arch presence per §7 scoring protocol;
+  record raw verdict. EVOLUTION.md is withheld until raw verdict is written
+  (§6.1, §6g). No modification of generator, templates, config, or governance
+  documents is permitted.
+incoming_first_action: >
+  Verify output directories are present and frame counts match generation
+  record before beginning frame review. Then read benchmark spec §7 scoring
+  protocol. Write raw verdict before consulting EVOLUTION.md.
+outgoing_session_completed:
+  - "TODO: list actions completed by outgoing archive-agent session"
+  - "Verified output directories present and frame counts confirmed"
+  - "Archive confirmation record created (or confirmed)"
+  - "EVOLUTION.md not consulted during archive session"
+outgoing_session_artifacts:
+  - path: benchmarks/PVI-ARCH-001_ARCHIVE_CONFIRMATION.md
+    type: document
+    status: created  # TODO: create this file if it does not exist
+incoming_read_sequence:
+  - path: benchmarks/PROMPT_VOCABULARY_ISOLATION_ARCH_BENCHMARK.md
+    reason: "Primary benchmark spec — scoring protocol and review procedure"
+  - path: benchmarks/NIB-001_GENERATION_RECORD.md
+    reason: "Confirms run count and frame count — baseline for review"
+incoming_withheld_documents:
+  - path: EVOLUTION.md
+    withheld_until: "Raw verdict written and timestamped from direct frame observation"
+    reason: "MANDATORY per §6.1 and §6g — prior findings must not contaminate raw frame assessment. Review-agent must produce raw verdict before EVOLUTION.md is opened."
+incoming_gate_conditions:
+  - id: pvi_arch_001_archive_confirmed
+    description: "Archive-agent confirmed outputs before review"
+    gate_met: false
+    evidence_path: null
+    notes: "Archive confirmation record not found — create before beginning review"
+  - id: pvi_arch_001_raw_verdict_written
+    description: "Raw verdict produced from direct observation before EVOLUTION.md consultation"
+    gate_met: false
+    evidence_path: null
+    notes: "Review-agent must produce raw verdict — this gate is pending"
+
+governance_state:
+  changelog_last_round: "17"
+  phase_authorized: true
+  frozen_files_confirmed: true
+  evolution_md_consulted: false
+  raw_verdict_written: false
+  archive_confirmed: false
+
+human_gate:
+  required: false
+  status: not_required
+  gate_reference: null
+
+provenance:
+  prior_packet: "relay/generated/archive-agent_to_review-agent_2026-05-31_01.yaml"
+  chain_depth: 2
+  loop_id: "PVI-ARCH-001_2026-05-31_loop1"
